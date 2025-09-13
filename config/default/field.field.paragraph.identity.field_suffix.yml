@@ -1,0 +1,21 @@
+uuid: 7affd7e2-90d9-49fa-81f8-7b0f2a59531f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_suffix
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: UvijQpWfBi66bC62IFmX2ccRPmDMnZ-7hPLWSCuW92o
+id: paragraph.identity.field_suffix
+field_name: field_suffix
+entity_type: paragraph
+bundle: identity
+label: Suffix
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

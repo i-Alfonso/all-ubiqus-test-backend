@@ -1,0 +1,33 @@
+uuid: 9ffbe941-e3b7-4d01-b2e3-476f84a33ce7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.brand.field_brand_logo
+    - field.field.paragraph.brand.field_slogan
+    - paragraphs.paragraphs_type.brand
+_core:
+  default_config_hash: RhnN1rLFff6FS7Lta-HjtU-6kV0u-M-ONhZNKUrG1VY
+id: paragraph.brand.default
+targetEntityType: paragraph
+bundle: brand
+mode: default
+content:
+  field_brand_logo:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: brand_log_image_style
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_slogan:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

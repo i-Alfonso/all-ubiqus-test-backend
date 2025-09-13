@@ -1,0 +1,38 @@
+uuid: d66fe62c-1af8-491f-81f7-eec35684f46b
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: d645FWt4eNOm24s5Fy5-d9e2RcHzYffUD4T09m_LubQ
+name: 'Presence Text'
+format: presence_text
+weight: 0
+filters:
+  filter_autop:
+    id: filter_autop
+    provider: filter
+    status: true
+    weight: 0
+    settings: {  }
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<0 href hreflang> <1> <2> <3> <4 cite> <5 type> <6 type start> <7> <8> <9> <10> <11 id> <12 id> <13 id> <14 id> <15 id> <16 src alt data-entity-type data-entity-uuid> <strong> <em> <a href> <ul> <li> <ol> <u> <s> <hr> <sup> <sub>'
+      filter_html_help: true
+      filter_html_nofollow: false
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: true
+    weight: 0
+    settings:
+      filter_url_length: 72

@@ -1,0 +1,20 @@
+uuid: 21370b55-ff7b-4549-84d5-ebd86e9ef053
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.ecard
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: 4C0hbv3JhDq4wxFurCb9l0x4Rw7xeliHd2aNRd5hhNI
+id: node.ecard
+target_entity_type_id: node
+target_bundle: ecard
+default_langcode: site_default
+language_alterable: true

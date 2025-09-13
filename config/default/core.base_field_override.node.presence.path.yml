@@ -1,0 +1,22 @@
+uuid: 2cb65ee6-9ee8-4caa-9d09-ef3dd3e2114e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+  module:
+    - path
+_core:
+  default_config_hash: _pjie1bRpWNxdGNugxyi123i4-H7WXshdORkwODnV5c
+id: node.presence.path
+field_name: path
+entity_type: node
+bundle: presence
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

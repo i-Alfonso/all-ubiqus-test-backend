@@ -1,0 +1,24 @@
+uuid: b38abaff-7b09-482f-b1d5-fcdbf61b049a
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.legal_document_type
+_core:
+  default_config_hash: Kb2CA0nYE6q9m31Fh9FmuoaiLwB2vcX8L8XyaOyErrI
+id: taxonomy_term.legal_document_type.status
+field_name: status
+entity_type: taxonomy_term
+bundle: legal_document_type
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

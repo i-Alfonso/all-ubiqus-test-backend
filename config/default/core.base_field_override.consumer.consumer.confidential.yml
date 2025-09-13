@@ -1,0 +1,24 @@
+uuid: c8b230b1-9a26-45c2-853b-bf7127c14b05
+langcode: en
+status: true
+dependencies:
+  module:
+    - consumers
+_core:
+  default_config_hash: rGQ2SdVQSGRGVn7qItj_iEQpQDva9aMxVIGWuTAjwGI
+id: consumer.consumer.confidential
+field_name: confidential
+entity_type: consumer
+bundle: consumer
+label: 'Is Confidential?'
+description: 'A boolean indicating whether the client secret needs to be validated or not.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

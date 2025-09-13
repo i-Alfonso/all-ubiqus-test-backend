@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: BRSP7Ms-Q6ZItw16E74vd8tNj3mEs_8jwOtM8C9KfjE
+langcode: en
+name: 'Test Ubiqus Distribution'
+mail: mail@mail.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /node
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: ''
+uuid: ba243dfa-3291-4f73-ba5b-8b59d7f434b2

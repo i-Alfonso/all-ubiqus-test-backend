@@ -1,0 +1,22 @@
+uuid: 664abdcd-8fe3-4c24-a1ea-58c9fffc8244
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+  module:
+    - path
+_core:
+  default_config_hash: CBlKOWaD9bBadmPwY8Qe500le-PDjVy4_TKr3Rk69Ys
+id: media.logo.path
+field_name: path
+entity_type: media
+bundle: logo
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

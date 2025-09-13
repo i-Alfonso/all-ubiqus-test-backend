@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_prefix
+    - paragraphs.paragraphs_type.identity
+id: paragraph.identity.field_prefix
+field_name: field_prefix
+entity_type: paragraph
+bundle: identity
+label: Prefix
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

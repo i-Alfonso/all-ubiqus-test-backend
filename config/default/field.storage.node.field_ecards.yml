@@ -1,0 +1,21 @@
+uuid: 40ae6104-d964-46f5-886b-d4da59b6b724
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: BPYHu9HW8rWQTeraByiYH9hMbf8Wv4qtk-kEJdJZ-wc
+id: node.field_ecards
+field_name: field_ecards
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,192 @@
+diff --git a/graphql/graphql_compose.graphqls b/graphql/graphql_compose.graphqls
+index 92f43221ebb9cf7a18a35f3f886fe79b67a20b5b..f370cbc92e9708c77d2558c48657a1f8388de5ce 100644
+--- a/graphql/graphql_compose.graphqls
++++ b/graphql/graphql_compose.graphqls
+@@ -358,3 +358,27 @@ union MetaTagUnion = MetaTagLink | MetaTagValue | MetaTagProperty
+ # ################################################################################
+ # #                                Metatag Module                                #
+ # ################################################################################
++
++# ################################################################################
++# #                          Field Address Module                                #
++# ################################################################################
++
++type Address {
++  langcode: String
++  country_code: String
++  locality: String
++  dependent_locality: String
++  postal_code: String
++  sorting_code: String
++  administrative_area: String
++  address_line1: String
++  address_line2: String
++  organization: String
++  given_name: String
++  additional_name: String
++  family_name: String
++}
++
++# ################################################################################
++# #                           Field Address Module                               #
++# ################################################################################
+diff --git a/src/DataManager.php b/src/DataManager.php
+index 1c295f756bbb8af8df569f3c6988aa721d0b92cd..6b27fa33e750bbcf87cacd301197e574f4d359ec 100644
+--- a/src/DataManager.php
++++ b/src/DataManager.php
+@@ -931,6 +931,29 @@ class DataManager {
+               ],
+             ],
+           ],
++          // Field Address Module.
++          'address' => [
++            'type' => 'Address',
++            'type_sdl' => 'Address',
++            'producers' => [
++              [
++                'type' => 'dataProducer',
++                'id' => 'address',
++                'map' => [
++                  [
++                    'id' => 'fromParent',
++                    'key' => 'entity',
++                    'value' => NULL,
++                  ],
++                  [
++                    'id' => 'fromValue',
++                    'key' => 'field',
++                    'value' => '{field_name}',
++                  ]
++                ],
++              ],
++            ],
++          ],
+         ]
+       ],
+       // @TODO extract from schema definitions) 
+diff --git a/src/Plugin/GraphQL/DataProducer/Field/FieldAddress.php b/src/Plugin/GraphQL/DataProducer/Field/FieldAddress.php
+new file mode 100644
+index 0000000000000000000000000000000000000000..f1a69b6edda632835f85193028337f29638ed7db
+--- /dev/null
++++ b/src/Plugin/GraphQL/DataProducer/Field/FieldAddress.php
+@@ -0,0 +1,120 @@
++<?php
++
++namespace Drupal\graphql_compose\Plugin\GraphQL\DataProducer\Field;
++
++use Symfony\Component\DependencyInjection\ContainerInterface;
++use Drupal\Core\Entity\EntityInterface;
++use Drupal\Core\Entity\FieldableEntityInterface;
++use Drupal\Core\Field\FieldItemListInterface;
++use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
++use Drupal\graphql\Plugin\GraphQL\DataProducer\DataProducerPluginBase;
++
++/**
++ * Produces a field instance from an entity.
++ *
++ * Can be used instead of the property path when information about the field
++ * item must be queryable. The property_path resolver always returns an array
++ * which sometimes causes information loss.
++ *
++ * @DataProducer(
++ *   id = "address",
++ *   name = @Translation("Field Address"),
++ *   description = @Translation("Selects a field from an entity."),
++ *   produces = @ContextDefinition("mixed",
++ *     label = @Translation("Field")
++ *   ),
++ *   consumes = {
++ *     "entity" = @ContextDefinition("entity",
++ *       label = @Translation("Parent entity")
++ *     ),
++ *     "field" = @ContextDefinition("string",
++ *       label = @Translation("Field name")
++ *     )
++ *   }
++ * )
++ */
++class FieldAddress extends DataProducerPluginBase implements ContainerFactoryPluginInterface {
++
++  /**
++   * The rendering service.
++   *
++   * @var \Drupal\Core\Render\RendererInterface
++   */
++  protected $renderer;
++
++  /**
++   * {@inheritdoc}
++   *
++   * @codeCoverageIgnore
++   */
++  public static function create(ContainerInterface $container, array $configuration, $pluginId, $pluginDefinition): self {
++    return new static(
++      $configuration,
++      $pluginId,
++      $pluginDefinition
++    );
++  }
++
++  /**
++   * EntityLinks constructor.
++   *
++   * @param array $configuration
++   *   The plugin configuration array.
++   * @param string $pluginId
++   *   The plugin id.
++   * @param mixed $pluginDefinition
++   *   The plugin definition.
++   */
++  public function __construct(
++    array $configuration,
++    string $pluginId,
++    $pluginDefinition
++  ) {
++    parent::__construct($configuration, $pluginId, $pluginDefinition);
++  }
++
++  /**
++   * Finds the requested field on the entity.
++   *
++   * @param \Drupal\Core\Entity\EntityInterface $entity
++   *   The entity that contains the field.
++   * @param string $field
++   *   The name of the field to return.
++   *
++   * @return \Drupal\Core\Field\FieldItemListInterface|null
++   *   A field item list if the field exists or null if the entity is not
++   *   fieldable or doesn't have the requested field.
++   */
++  public function resolve(EntityInterface $entity, string $field) {
++    if (!$entity instanceof FieldableEntityInterface || !$entity->hasField($field)) {
++      return NULL;
++    }
++
++    $value = $entity->get($field);
++
++    if (!$value) {
++      return NULL;
++    }
++
++    if (!$value->first()) {
++      return NULL;
++    }
++
++    return [
++      'langcode' => $value->langcode,
++      'country_code' => $value->country_code,
++      'locality' => $value->locality,
++      'dependent_locality' => $value->dependent_locality,
++      'postal_code' => $value->postal_code,
++      'sorting_code' => $value->sorting_code,
++      'administrative_area' => $value->administrative_area,
++      'address_line1' => $value->address_line1,
++      'address_line2' => $value->address_line2,
++      'organization' => $value->organization,
++      'given_name' => $value->given_name,
++      'additional_name' => $value->additional_name,
++      'family_name' => $value->family_name,
++    ];
++  }
++
++}

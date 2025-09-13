@@ -1,0 +1,12 @@
+uuid: d3082377-17f2-49a3-afda-12f6b2e67a46
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: u5Zq8BqwU1ia1nXzzcA8cBDL6hm73f7cTp5PxxRYVfk
+id: brand
+label: Brand
+icon_uuid: null
+icon_default: null
+description: 'An image and description field to define the brand.'
+behavior_plugins: {  }

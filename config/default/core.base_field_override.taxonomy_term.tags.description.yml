@@ -1,0 +1,23 @@
+uuid: 8a97f7c2-caf3-40c0-8006-dc8d47ee9471
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tags
+  module:
+    - text
+_core:
+  default_config_hash: dPkIxwuwoLtW88s92Ci151mBCoZlbLp3CegCvsx6E48
+id: taxonomy_term.tags.description
+field_name: description
+entity_type: taxonomy_term
+bundle: tags
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

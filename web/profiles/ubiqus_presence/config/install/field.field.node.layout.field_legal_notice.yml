@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legal_notice
+    - node.type.layout
+id: node.layout.field_legal_notice
+field_name: field_legal_notice
+entity_type: node
+bundle: layout
+label: 'Legal Notice'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

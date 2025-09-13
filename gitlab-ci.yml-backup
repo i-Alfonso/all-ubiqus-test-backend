@@ -1,0 +1,143 @@
+# variables:
+#   GIT_STRATEGY: clone
+
+# build-issue-mr-env:
+#   stage: build
+#   only:
+#     refs:
+#       - merge_requests
+#     variables:
+#       - $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "develop" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME =~ /^develop\/.*$/ || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "master" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME =~ /^master\/.*$/
+#   tags:
+#     - docker-registry
+#     - drupal
+#     - dev
+#     - feature
+#   script:
+#     - echo "This job deploys something from the $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME branch."
+#     - pwd; ls -la; id
+#     - export DOMAIN=ubiqus.me
+#     - export FILE_ENV_PER_ENV=/home/gitlab-runner/dockervolumes/ubiqus.me/feature-shared/feature-shared.env
+#     - export FILE_ENV=.env
+#     - cat $FILE_ENV_PER_ENV > $FILE_ENV
+#     - export GITFLOW_FEATURE_BRANCH_EXTRACTED=$(echo $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | cut -d'/' -f 1)
+#     - export GITFLOW_FEATURE_BRANCH=$(echo "$GITFLOW_FEATURE_BRANCH_EXTRACTED" | sed -e 's/\(.*\)/\L\1/')
+#     - export GITFLOW_DOMAIN=$GITFLOW_FEATURE_BRANCH
+#     - echo "DOMAIN=$DOMAIN" >> $FILE_ENV
+#     - echo "GITFLOW_FEATURE_BRANCH=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     - echo "DOMAINS_ALLOWED=$GITFLOW_DOMAIN.$DOMAIN" >> $FILE_ENV
+#     - echo "HASH_VERSION=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     - export COMPOSE_FILE=docker-compose.issue-mr.yml
+#     - export DOCKER_COMPOSE_SERVICE=dashboard-issue-mr
+#     - export DOCKER_COMPOSE_SERVICE_ISSUE_MR=$DOCKER_COMPOSE_SERVICE-$GITFLOW_FEATURE_BRANCH
+#     - export ISSUE_MR_DC_SERVICE_NAME=s/$DOCKER_COMPOSE_SERVICE/$DOCKER_COMPOSE_SERVICE_ISSUE_MR/g 
+#     - sed -i $ISSUE_MR_DC_SERVICE_NAME $COMPOSE_FILE
+#     - echo "DOCKER_COMPOSE_SERVICE_ISSUE_MR=$DOCKER_COMPOSE_SERVICE_ISSUE_MR" >> $FILE_ENV
+#     - echo "SERVICE=$DOCKER_COMPOSE_SERVICE_ISSUE_MR-www" >> $FILE_ENV
+#     - echo "DB_HOST=$DOCKER_COMPOSE_SERVICE_ISSUE_MR-db" >> $FILE_ENV
+#     - cat $COMPOSE_FILE
+#     - cat $FILE_ENV
+#     - env/scripts/dc-env-destroy.sh
+#     - env/scripts/dc-env-start.sh
+#     - env/scripts/dc-drush.sh updb -y -vvv
+#     - env/scripts/dc-drush.sh cr
+#     - env/scripts/dc-config-import.sh
+#     - env/scripts/dc-drush.sh cr
+#     - env/scripts/dc-set-perm-owner.sh
+#     - docker ps
+#     - docker images
+#     - cat $FILE_ENV
+
+# deploy-develop-prod:
+#   stage: deploy
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "develop"'
+#       when: always
+#     - when: never
+#   tags:
+#   tags:
+#     - docker-registry
+#     - drupal
+#     - dev
+#   script:
+#     - echo "This job deploys something from the $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME branch."
+#     - pwd; ls -la; id
+#     - export DOMAIN=ubiqus.me
+#     - export FILE_ENV_PER_ENV=/home/gitlab-runner/dockervolumes/ubiqus.me/develop/develop.env
+#     - export FILE_ENV=.env
+#     - cat $FILE_ENV_PER_ENV > $FILE_ENV
+#     - export GITFLOW_FEATURE_BRANCH=$(echo $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | cut -d'/' -f 1)
+#     - export GITFLOW_DOMAIN=$GITFLOW_FEATURE_BRANCH
+#     - echo "DOMAIN=$DOMAIN" >> $FILE_ENV
+#     - echo "GITFLOW_FEATURE_BRANCH=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     # - echo "DOMAINS_ALLOWED=$GITFLOW_DOMAIN.$DOMAIN" >> $FILE_ENV
+#     - echo "HASH_VERSION=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     - cat docker-compose.prod.yml
+#     - cat $FILE_ENV
+#     - env/scripts/dc-env-destroy.sh
+#     - env/scripts/dc-env-start.sh
+#     - env/scripts/dc-drush.sh updb -y
+#     - env/scripts/dc-drush.sh cr
+#     - env/scripts/dc-config-import.sh
+#     - env/scripts/dc-drush.sh cr
+#     - docker ps
+#     - docker images
+
+# clean-up-develop:
+#   stage: build
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "develop" || $CI_COMMIT_BRANCH == "master"'
+#       when: always
+#     - when: never
+#   tags:
+#     - docker-registry
+#     - drupal
+#     - dev
+#   script:
+#     - echo "This job deploys something from the $CI_COMMIT_BRANCH branch. "
+#     - docker network ls
+#     - docker ps -a
+#     - docker images
+#     - echo "======================================================================="
+#     - export GITFLOW_FEATURE_BRANCH_EXTRACTED=$(echo $CI_COMMIT_TITLE | cut -d'/' -f 1)
+#     - export GITFLOW_FEATURE_BRANCH=$(echo "$GITFLOW_FEATURE_BRANCH_EXTRACTED" | sed -e 's/\(.*\)/\L\1/')
+#     - docker rm -f $(docker ps | grep $GITFLOW_FEATURE_BRANCH | awk '{print $1}')
+#     - docker image rm $(docker images | grep $GITFLOW_FEATURE_BRANCH | awk '{print $3}')
+#     - echo "y" | docker system prune
+#     - echo "======================================================================="
+#     - docker network ls
+#     - docker ps -a
+#     - docker images
+
+# deploy-prod:
+#   stage: deploy
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "master"'
+#       when: always
+#     - when: never
+#   tags:
+#     - drupal
+#     - prod
+#   script:
+#     - echo "This job deploys something from the $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME branch."
+#     - pwd; ls -la; id
+#     - export DOMAIN=ubiqus.me
+#     - export FILE_ENV_PER_ENV=/home/gitlab-runner/dockervolumes/ubiqus.me/prod/prod.env
+#     - export FILE_ENV=.env
+#     - cat $FILE_ENV_PER_ENV > $FILE_ENV
+#     - export GITFLOW_FEATURE_BRANCH=$(echo $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | cut -d'/' -f 1)
+#     - export GITFLOW_DOMAIN=$GITFLOW_FEATURE_BRANCH
+#     - echo "DOMAIN=$DOMAIN" >> $FILE_ENV
+#     - echo "GITFLOW_FEATURE_BRANCH=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     # - echo "DOMAINS_ALLOWED=$GITFLOW_DOMAIN.$DOMAIN" >> $FILE_ENV
+#     - echo "HASH_VERSION=$GITFLOW_FEATURE_BRANCH" >> $FILE_ENV
+#     - cat docker-compose.prod.yml
+#     - cat $FILE_ENV
+#     - env/scripts/dc-env-destroy.sh
+#     - env/scripts/dc-env-start.sh
+#     - env/scripts/dc-drush.sh updb -y
+#     - env/scripts/dc-drush.sh cr
+#     - env/scripts/dc-config-import.sh
+#     - env/scripts/dc-drush.sh cr
+#     - docker ps
+#     - docker images

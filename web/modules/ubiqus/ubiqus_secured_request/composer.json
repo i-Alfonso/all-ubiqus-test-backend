@@ -1,0 +1,8 @@
+{
+  "name": "ubiqus/ubiqus_secured_request",
+  "type": "drupal-module",
+  "description": "Secured Requests Controller",
+  "keywords": ["Drupal", "Ubiqus", "Controller", "Secured Requests"],
+  "minimum-stability": "dev",
+  "require": { }
+}

@@ -1,0 +1,16 @@
+uuid: 851b254a-0fbe-42fa-9678-8639caf56ec0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.api_annon_client
+  module:
+    - user
+_core:
+  default_config_hash: itesKoUpH4iJkSTq6eWzK5i_vorLp6CxXYDvH8SpjaI
+id: user_remove_role_action.api_annon_client
+label: 'Remove the API Annon Client role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: api_annon_client

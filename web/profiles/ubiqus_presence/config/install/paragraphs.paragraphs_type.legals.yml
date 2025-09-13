@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: legals
+label: Legals
+icon_uuid: null
+icon_default: null
+description: 'A legal text field and link to legal pages'
+behavior_plugins: {  }

@@ -1,0 +1,12 @@
+uuid: 4f7ccbcd-a29d-4556-a3d3-c134f588dfdd
+langcode: es
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 9bry1xtSSZAgYZRbnKmwJOf5Ru66JEcTv4REoBNMipo
+id: social_links
+label: 'Social Links'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

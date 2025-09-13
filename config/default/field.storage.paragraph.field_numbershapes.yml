@@ -1,0 +1,22 @@
+uuid: fd42b74c-1da5-4443-945f-40ab5b4f3022
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: Y_auqiVp9xipAf7LCRlPODHTUVA6THfUn1ju9MfVOEE
+id: paragraph.field_numbershapes
+field_name: field_numbershapes
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

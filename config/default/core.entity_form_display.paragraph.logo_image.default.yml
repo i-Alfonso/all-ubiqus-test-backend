@@ -1,0 +1,26 @@
+uuid: a9f0656e-f86d-4525-be4c-3b34ee47c16b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.logo_image.field_images
+    - paragraphs.paragraphs_type.logo_image
+  module:
+    - media_library
+_core:
+  default_config_hash: gYKPgDE74YK9SM8e1irDp2dGifMM2BdDRMAZhKajQFU
+id: paragraph.logo_image.default
+targetEntityType: paragraph
+bundle: logo_image
+mode: default
+content:
+  field_images:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

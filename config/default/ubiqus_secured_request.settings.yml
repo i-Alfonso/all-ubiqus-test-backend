@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: v8_q3QvbI-ewMgMshNjcJ32FBagUqSeYunbOq-obl7k
+saml_over_user_login: 0
+force_logout_drupal_and_saml: 0
+redirect_anon_users_to_saml: user
+idm_metadata_non_prod: null
+idm_metadata_prod: null

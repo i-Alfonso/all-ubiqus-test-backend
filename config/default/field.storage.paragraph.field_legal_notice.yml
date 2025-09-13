@@ -1,0 +1,23 @@
+uuid: d1d1a8bd-e67b-4501-a0a9-f0318bebe1e2
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: 2qKSscxg0j4gf6H-7WOl2qxw1nr5NiDH0zGsU_UatcU
+id: paragraph.field_legal_notice
+field_name: field_legal_notice
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,31 @@
+uuid: a551d474-9dee-4257-bace-5ed203e9c5e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_components
+    - node.type.article
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: QgBvUJVh_WYRpT3M_iaq1tk6e1Unk9BYhVFga4omHPw
+id: node.article.field_components
+field_name: field_components
+entity_type: node
+bundle: article
+label: Components
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles: null
+    negate: 0
+    target_bundles_drag_drop:
+      custom_text:
+        weight: 2
+        enabled: false
+field_type: entity_reference_revisions

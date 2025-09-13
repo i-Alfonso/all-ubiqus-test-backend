@@ -1,0 +1,29 @@
+uuid: 2d8424ee-e50b-4b94-a6fe-e17339cb5430
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: BPgwVfTj_b0K785UTIUPLaEPWKYiSiGiG64zdfp04-o
+id: paragraph.field_theme
+field_name: field_theme
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: sweet
+      label: Sweet
+    -
+      value: original
+      label: Original
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

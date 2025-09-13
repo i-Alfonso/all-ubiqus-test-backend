@@ -1,0 +1,23 @@
+uuid: 3c0b3f00-5994-479b-849f-3823aedd0b7d
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+_core:
+  default_config_hash: CthNLOf0f-Wh6ld2CQ4G-p_vMTIrasWqVrLrSNDptcI
+id: node.field_legal_menu
+field_name: field_legal_menu
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

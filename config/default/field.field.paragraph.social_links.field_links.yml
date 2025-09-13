@@ -1,0 +1,75 @@
+uuid: 1d11eacb-3f23-4198-95ec-813ef46a5956
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links
+    - paragraphs.paragraphs_type.links
+    - paragraphs.paragraphs_type.social_links
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 9w9u5LnumsyqhkagOHeRD1as6KDOPlo8FQ5_uZBo38s
+id: paragraph.social_links.field_links
+field_name: field_links
+entity_type: paragraph
+bundle: social_links
+label: Links
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      links: links
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 17
+        enabled: false
+      bg_papercraft:
+        weight: 18
+        enabled: false
+      brand:
+        weight: 19
+        enabled: false
+      custom_text:
+        weight: 20
+        enabled: false
+      email:
+        weight: 21
+        enabled: false
+      identity:
+        weight: 22
+        enabled: false
+      legal_consent:
+        weight: 23
+        enabled: false
+      legals:
+        weight: 24
+        enabled: false
+      link_default:
+        weight: 25
+        enabled: false
+      links:
+        weight: 26
+        enabled: true
+      logo_image:
+        weight: 27
+        enabled: false
+      organization:
+        weight: 28
+        enabled: false
+      phone:
+        weight: 29
+        enabled: false
+      profession_job_title:
+        weight: 30
+        enabled: false
+      social_links:
+        weight: 16
+        enabled: false
+field_type: entity_reference_revisions

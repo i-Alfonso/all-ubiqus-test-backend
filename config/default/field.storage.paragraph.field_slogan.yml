@@ -1,0 +1,23 @@
+uuid: d8a9bd8c-835c-4919-b80a-ee7a02c20ba8
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: HPTcnBTw-6RV8C2hsLfQm5jji3ZscCgiuB8ZQi9gaCw
+id: paragraph.field_slogan
+field_name: field_slogan
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

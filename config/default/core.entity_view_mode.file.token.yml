@@ -1,0 +1,13 @@
+uuid: de9bacc5-9b0e-47a8-a994-5f793ee9f151
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+_core:
+  default_config_hash: T6IiNXJhdrBudWJ_guxnUz3p71T0lFcidLSTM9VlFl8
+id: file.token
+label: Token
+description: ''
+targetEntityType: file
+cache: true

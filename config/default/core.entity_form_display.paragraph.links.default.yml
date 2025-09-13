@@ -1,0 +1,34 @@
+uuid: f67544d6-9e7e-4ee4-9bc3-5f8e24fa7d28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.links.field_link_type
+    - field.field.paragraph.links.field_url
+    - paragraphs.paragraphs_type.links
+  module:
+    - link
+_core:
+  default_config_hash: MUQ-r1cHoS4QTQGVNBXtLb-uzOr9qoyJfAk-upIZZxM
+id: paragraph.links.default
+targetEntityType: paragraph
+bundle: links
+mode: default
+content:
+  field_link_type:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_url:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: 'https://www.myfavoritesocialnetwork.com/account'
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

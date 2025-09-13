@@ -1,0 +1,20 @@
+uuid: 2886f2c6-f5e4-4ce4-bd99-e195b4c887bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.links_type
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: ao-ZjLIl2hzvtafbnXdi6wdCHA_gOdXBFTpeLfgqaII
+id: taxonomy_term.links_type
+target_entity_type_id: taxonomy_term
+target_bundle: links_type
+default_langcode: site_default
+language_alterable: false

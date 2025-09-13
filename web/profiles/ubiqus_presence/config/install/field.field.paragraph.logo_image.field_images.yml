@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_images
+    - media.type.image
+    - media.type.logo
+    - paragraphs.paragraphs_type.logo_image
+id: paragraph.logo_image.field_images
+field_name: field_images
+entity_type: paragraph
+bundle: logo_image
+label: Images
+description: 'Choose the Type of Image you want to use.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+      logo: logo
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: image
+field_type: entity_reference

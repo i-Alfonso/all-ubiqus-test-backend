@@ -1,0 +1,20 @@
+uuid: c6f0e456-5014-4ef3-8a63-e1f1470eade3
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.legal_consent
+_core:
+  default_config_hash: iywurujZO_E7gpfDPSm2IpstcFN-9ddfsjoDp8_GoAY
+id: paragraph.legal_consent.created
+field_name: created
+entity_type: paragraph
+bundle: legal_consent
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

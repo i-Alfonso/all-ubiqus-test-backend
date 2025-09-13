@@ -1,0 +1,26 @@
+uuid: 3ecde1aa-00c5-495b-abe9-75e0cf581a14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.presence
+  module:
+    - text
+_core:
+  default_config_hash: f3JfiVQf_layTCpj1vap1nPueMgS52GRLq6u3WN7xOg
+id: node.presence.body
+field_name: body
+entity_type: node
+bundle: presence
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

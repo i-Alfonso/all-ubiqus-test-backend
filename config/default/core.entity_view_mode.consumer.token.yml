@@ -1,0 +1,13 @@
+uuid: 04df8d1f-9232-4045-9b91-bd3cf441d4bf
+langcode: en
+status: true
+dependencies:
+  module:
+    - consumers
+_core:
+  default_config_hash: lX6ZOwyWTRXDgxM8MlwRl9i2--78KJVVkMp9Yoe9Z4M
+id: consumer.token
+label: Token
+description: ''
+targetEntityType: consumer
+cache: true

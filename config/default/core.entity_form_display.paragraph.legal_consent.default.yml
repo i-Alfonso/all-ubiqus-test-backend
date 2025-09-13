@@ -1,0 +1,35 @@
+uuid: 0944665d-aff7-4d8e-9bcd-c2c47437b32b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.legal_consent.field_consent
+    - field.field.paragraph.legal_consent.field_legal_document
+    - paragraphs.paragraphs_type.legal_consent
+_core:
+  default_config_hash: 6TwhBB51hjrCpAmdF87LPFrZgHG8wPd_5OhyrA7JluA
+id: paragraph.legal_consent.default
+targetEntityType: paragraph
+bundle: legal_consent
+mode: default
+content:
+  field_consent:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_legal_document:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

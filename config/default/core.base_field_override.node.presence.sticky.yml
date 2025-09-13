@@ -1,0 +1,24 @@
+uuid: 4974e1b4-1db0-490d-a09e-82e031404790
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+_core:
+  default_config_hash: N-O7K7vo7B1HICqlJY4UwcO6anYK-qonQ0skKBIM4yo
+id: node.presence.sticky
+field_name: sticky
+entity_type: node
+bundle: presence
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,19 @@
+uuid: d7bece35-2e46-44b9-94c6-f3b04ac66d05
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+_core:
+  default_config_hash: MpNUnkahI8r8FNHg1wUJMomVkgwrlMDZe-2aW3qo_wQ
+name: Presence
+type: presence
+description: 'A presence node allow to define the data structure to create a Ecard with their own components to be exposed on the API.'
+help: null
+new_revision: false
+preview_mode: 0
+display_submitted: true

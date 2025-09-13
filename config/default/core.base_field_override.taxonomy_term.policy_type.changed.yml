@@ -1,0 +1,20 @@
+uuid: 750c149f-f286-45fe-9ecf-65cc26dcd7c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.policy_type
+_core:
+  default_config_hash: 4Tq9nvSt7St_2wdDbf7lun2gyJdiZtTxf07novgtkMc
+id: taxonomy_term.policy_type.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: policy_type
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

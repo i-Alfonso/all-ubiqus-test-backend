@@ -1,0 +1,26 @@
+<?php
+
+/**
+ * @file
+ * Contains ubiqus_secured_request.module.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\Core\Url;
+
+/**
+ * Implements hook_help().
+ */
+function ubiqus_secured_request_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    // Main module help for the ubiqus_secured_request module.
+    case 'help.page.ubiqus_secured_request':
+      $output = '';
+      $output .= '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('ubiqus_secured_request Controller') . '</p>';
+      return $output;
+
+    default:
+  }
+}
+

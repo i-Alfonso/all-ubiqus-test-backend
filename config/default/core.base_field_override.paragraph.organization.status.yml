@@ -1,0 +1,24 @@
+uuid: 17d727dd-3697-4ada-aa88-109ae3831685
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: Uoe3Mh77hr2dgkwmZ4ZVMcn2BCrAgrZrFHCacs_wZxg
+id: paragraph.organization.status
+field_name: status
+entity_type: paragraph
+bundle: organization
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

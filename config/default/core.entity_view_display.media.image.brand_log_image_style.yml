@@ -1,0 +1,35 @@
+uuid: 19cdf5c4-5685-4797-b16e-66cdb723eba3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.brand_log_image_style
+    - field.field.media.image.field_media_image
+    - image.style.page_logo
+    - media.type.image
+  module:
+    - image
+_core:
+  default_config_hash: 60o7Iq95DflRqVYaQw8c0aekklNFOpCYrB2UMAqva-M
+id: media.image.brand_log_image_style
+targetEntityType: media
+bundle: image
+mode: brand_log_image_style
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: page_logo
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  langcode: true
+  name: true
+  thumbnail: true
+  uid: true

@@ -1,0 +1,21 @@
+uuid: 52046519-3c1f-48c6-a936-ae42bc6aabb1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_slogan
+    - paragraphs.paragraphs_type.brand
+_core:
+  default_config_hash: JZXV6ZrIW3-ZL0LOxlWMzWGVKV8L3nSRkNHCz9P8lMM
+id: paragraph.brand.field_slogan
+field_name: field_slogan
+entity_type: paragraph
+bundle: brand
+label: Slogan
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

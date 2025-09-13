@@ -1,0 +1,77 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ecard_background
+    - node.type.ecard
+    - paragraphs.paragraphs_type.bg_gradient
+    - paragraphs.paragraphs_type.bg_papercraft
+  module:
+    - entity_reference_revisions
+id: node.ecard.field_ecard_background
+field_name: field_ecard_background
+entity_type: node
+bundle: ecard
+label: 'eCard Background'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      bg_papercraft: bg_papercraft
+      bg_gradient: bg_gradient
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 16
+        enabled: false
+      bg_gradient:
+        weight: 18
+        enabled: true
+      bg_papercraft:
+        weight: 15
+        enabled: true
+      brand:
+        weight: 17
+        enabled: false
+      custom_text:
+        weight: 18
+        enabled: false
+      email:
+        weight: 19
+        enabled: false
+      identity:
+        weight: 20
+        enabled: false
+      legal_consent:
+        weight: 21
+        enabled: false
+      legals:
+        weight: 22
+        enabled: false
+      link_default:
+        weight: 23
+        enabled: false
+      links:
+        weight: 24
+        enabled: false
+      logo_image:
+        weight: 25
+        enabled: false
+      organization:
+        weight: 26
+        enabled: false
+      phone:
+        weight: 27
+        enabled: false
+      profession_job_title:
+        weight: 28
+        enabled: false
+      social_links:
+        weight: 32
+        enabled: false
+field_type: entity_reference_revisions

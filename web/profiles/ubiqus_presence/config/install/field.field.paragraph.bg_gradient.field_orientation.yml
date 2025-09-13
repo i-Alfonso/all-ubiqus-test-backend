@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_orientation
+    - paragraphs.paragraphs_type.bg_gradient
+  module:
+    - options
+id: paragraph.bg_gradient.field_orientation
+field_name: field_orientation
+entity_type: paragraph
+bundle: bg_gradient
+label: Orientation
+description: "left|Left\r\nright|Right"
+required: true
+translatable: true
+default_value:
+  -
+    value: left
+default_value_callback: ''
+settings: {  }
+field_type: list_string

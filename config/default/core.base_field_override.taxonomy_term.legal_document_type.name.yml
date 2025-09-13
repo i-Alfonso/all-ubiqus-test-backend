@@ -1,0 +1,20 @@
+uuid: e7a56c86-7362-47da-8cad-48228ea2ffca
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.legal_document_type
+_core:
+  default_config_hash: cW6bvXXSSFV7jEIT4vsf2e2s5beo0s4ia534U6rvnas
+id: taxonomy_term.legal_document_type.name
+field_name: name
+entity_type: taxonomy_term
+bundle: legal_document_type
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

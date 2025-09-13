@@ -1,0 +1,26 @@
+uuid: e2140572-917a-49f0-92b6-b8cdb77fd8b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.address.field_address
+    - paragraphs.paragraphs_type.address
+  module:
+    - address
+_core:
+  default_config_hash: BUMIHihPQtOTqceTxYqxH9qMri2YeviWxaJqVpBs6LI
+id: paragraph.address.default
+targetEntityType: paragraph
+bundle: address
+mode: default
+content:
+  field_address:
+    type: address_default
+    weight: 5
+    region: content
+    settings:
+      wrapper_type: details
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,20 @@
+uuid: 8ea619eb-e598-458a-8b98-aa8fd502bf58
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.page
+_core:
+  default_config_hash: RAgd5_zT-h9mVwyswfqM0p7K7hx75u2hgEXTvRo4svE
+id: node.page.title
+field_name: title
+entity_type: node
+bundle: page
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

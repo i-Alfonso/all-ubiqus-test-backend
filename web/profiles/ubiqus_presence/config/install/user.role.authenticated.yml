@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.presence_text
+    - node.type.presence
+  module:
+    - contact
+    - filter
+    - media
+    - node
+    - search
+    - shortcut
+    - system
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access shortcuts'
+  - 'access site-wide contact form'
+  - 'create presence content'
+  - 'search content'
+  - 'use text format presence_text'
+  - 'view media'

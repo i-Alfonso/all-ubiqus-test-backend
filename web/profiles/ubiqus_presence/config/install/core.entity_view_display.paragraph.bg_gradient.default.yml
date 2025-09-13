@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.bg_gradient.field_color
+    - field.field.paragraph.bg_gradient.field_orientation
+    - paragraphs.paragraphs_type.bg_gradient
+  module:
+    - color_field
+    - options
+id: paragraph.bg_gradient.default
+targetEntityType: paragraph
+bundle: bg_gradient
+mode: default
+content:
+  field_color:
+    type: color_field_formatter_text
+    label: above
+    settings:
+      format: hex
+      opacity: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_orientation:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

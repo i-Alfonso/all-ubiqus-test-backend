@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_buying_signal
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_buying_signal
+field_name: field_buying_signal
+entity_type: paragraph
+bundle: organization
+label: 'Buying signal'
+description: 'E.g. Buying signal: invest heavily in new technology, has recently hired a new CTO or implemented a new technical tool'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

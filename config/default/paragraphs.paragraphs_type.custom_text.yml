@@ -1,0 +1,12 @@
+uuid: 3626626c-d961-47c6-a0a1-9fc79f0ab13a
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: mxJmkR7SyhO2vn5JoeyaO0b3Yf5Fjv2b1awTtI2t1Rg
+id: custom_text
+label: 'Custom Text'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

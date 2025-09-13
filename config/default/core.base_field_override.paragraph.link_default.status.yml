@@ -1,0 +1,24 @@
+uuid: ec572760-a2dd-4d2c-8d8c-b2adb4123e6f
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.link_default
+_core:
+  default_config_hash: qvFYUQSw3hRLhr-RujhaTTT-_N6d7lXO_XUAR60Bzr0
+id: paragraph.link_default.status
+field_name: status
+entity_type: paragraph
+bundle: link_default
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

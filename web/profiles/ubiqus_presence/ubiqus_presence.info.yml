@@ -1,0 +1,91 @@
+name: ubiqus_presence
+type: profile
+description: 'Ubiqus - Presence - Manage the base presence to integrate.'
+version: '0.1'
+core_version_requirement: '^10 || ^11'
+
+# Modules to install to support the profile.
+install:
+  - address
+  - admin_toolbar
+  - automated_cron
+  - big_pipe
+  - block
+  - block_content
+  - breakpoint
+  - color_field
+  - config
+  - consumers
+  - contact
+  - contextual
+  - ctools
+  - datetime
+  - decoupled_router
+  - dynamic_page_cache
+  - editor
+  - entity_browser
+  - entity_browser_enhanced
+  - entity_browser_entity_form
+  - entity_reference_revisions
+  - field
+  - field_group
+  - field_ui
+  - file
+  - filter
+  - gin_toolbar
+  - help
+  - history
+  - image
+  - inline_entity_form
+  - jsonapi
+  - jsonapi_defaults
+  - jsonapi_extras
+  - jsonapi_image_styles
+  - language
+  - link
+  - locale
+  - media
+  - media_library
+  - menu_link_content
+  - menu_ui
+  - options
+  - paragraphs_type_permissions
+  - path
+  - path_alias
+  - search
+  - seckit
+  - serialization
+  - shield
+  - shortcut
+  - simple_oauth
+  - subrequests
+  - telephone
+  - telephone_formatter
+  - telephone_validation
+  - text
+  - token
+  - toolbar
+  - ubiqus_secured_request
+  - user
+  - views_ui
+  - pathauto
+  - content_translation
+  - paragraphs
+
+# Required modules
+# Note that any dependencies of the modules listed here will be installed automatically.
+dependencies:
+  - node
+  - block
+  - views
+  - mysql
+  - page_cache
+  - system
+  - taxonomy
+
+# List any themes that should be installed as part of the profile installation.
+# Note that this will not set any theme as the default theme.
+themes:
+  - claro
+  - gin
+  - ubiqus

@@ -1,0 +1,9 @@
+first_day: 0
+country:
+  default: MX
+timezone:
+  default: America/Mexico_City
+  user:
+    configurable: true
+    default: 0
+    warn: false

@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: link_default
+label: 'Link Default'
+icon_uuid: null
+icon_default: null
+description: 'A field link and checkbox to set open blank behavior.'
+behavior_plugins: {  }

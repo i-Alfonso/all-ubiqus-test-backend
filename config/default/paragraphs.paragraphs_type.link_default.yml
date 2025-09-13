@@ -1,0 +1,12 @@
+uuid: 91ed954c-31b5-4176-bfd0-42f1c34b07ca
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: kYmJH4dDPMTFB90bBLlLSa_jnYv0qdKacFOfdeuMY1I
+id: link_default
+label: 'Link Default'
+icon_uuid: null
+icon_default: null
+description: 'A field link and checkbox to set open blank behavior.'
+behavior_plugins: {  }

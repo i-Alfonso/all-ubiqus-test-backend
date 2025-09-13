@@ -1,0 +1,86 @@
+uuid: c0e908e3-0cd8-44fa-9322-6e80e755adc0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.organization.field_buying_signal
+    - field.field.paragraph.organization.field_characteristics
+    - field.field.paragraph.organization.field_company_name
+    - field.field.paragraph.organization.field_general_location
+    - field.field.paragraph.organization.field_industry
+    - field.field.paragraph.organization.field_revenue
+    - field.field.paragraph.organization.field_size
+    - field.field.paragraph.organization.field_slogan
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: wCSCmF4ODMDcf6h36btEmEjXMYdQYRuUH0gP-IGIu-I
+id: paragraph.organization.default
+targetEntityType: paragraph
+bundle: organization
+mode: default
+content:
+  field_buying_signal:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_characteristics:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_company_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_general_location:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_industry:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_revenue:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_size:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_slogan:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

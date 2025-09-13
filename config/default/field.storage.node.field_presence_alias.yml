@@ -1,0 +1,23 @@
+uuid: 6ede63b0-bd25-4c4c-b2cb-b5e6f5dc81ad
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: i2kMrBlWpW5bit91aGVhcO7bfrUZdVzTnPhoSuqLgBA
+id: node.field_presence_alias
+field_name: field_presence_alias
+entity_type: node
+type: string
+settings:
+  max_length: 80
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

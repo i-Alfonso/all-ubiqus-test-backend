@@ -1,0 +1,31 @@
+uuid: cf19ecb3-610f-4317-b008-dc90fb0ed9de
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.presence.body
+    - field.field.node.presence.field_ecards
+    - field.field.node.presence.field_presence_alias
+    - field.field.node.presence.field_tags
+    - node.type.presence
+  module:
+    - user
+_core:
+  default_config_hash: yvWk6eCz-sjv98UJLcbomeQY8435TW6A95FaNvPkXhQ
+id: node.presence.teaser
+targetEntityType: node
+bundle: presence
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_ecards: true
+  field_presence_alias: true
+  field_tags: true
+  langcode: true

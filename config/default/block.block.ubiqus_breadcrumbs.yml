@@ -1,0 +1,22 @@
+uuid: f7596d09-ea13-4558-9be6-46a1af495848
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: h33_OL3XYV8GiYodzoUzsbqJiiyANzbA72PCtD_TW1Q
+id: ubiqus_breadcrumbs
+theme: ubiqus
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

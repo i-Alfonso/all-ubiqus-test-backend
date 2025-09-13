@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_industry
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_industry
+field_name: field_industry
+entity_type: paragraph
+bundle: organization
+label: Industry
+description: 'E.g. Software development'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,12 @@
+uuid: f1b92507-ec61-4859-b64a-bd186407c820
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: MJKPwb625oR4IcUZzwI6H0qftTOiYM4J_aG9_zyB6Fw
+id: phone
+label: Phone
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

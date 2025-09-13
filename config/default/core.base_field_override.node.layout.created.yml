@@ -1,0 +1,20 @@
+uuid: 689e3cdb-731d-49a4-83ce-4b2412d7c8b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.layout
+_core:
+  default_config_hash: cp4ywDeLc2aS97mrd278ZA7ccBQTiaBxye8FK5hHRuw
+id: node.layout.created
+field_name: created
+entity_type: node
+bundle: layout
+label: 'Authored on'
+description: 'The time that the node was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

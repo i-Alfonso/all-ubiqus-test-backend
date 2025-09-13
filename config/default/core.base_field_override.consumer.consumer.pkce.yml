@@ -1,0 +1,24 @@
+uuid: e04befc2-3144-4888-ac7a-ea241572d5d7
+langcode: en
+status: true
+dependencies:
+  module:
+    - consumers
+_core:
+  default_config_hash: iW1A-MvFw2fbTZNizADMpE_KhH-UQCxdhtaxMiZAt_M
+id: consumer.consumer.pkce
+field_name: pkce
+entity_type: consumer
+bundle: consumer
+label: 'Use PKCE?'
+description: 'A boolean indicating whether the client uses @pkce (e.g., a native client or SPA)'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

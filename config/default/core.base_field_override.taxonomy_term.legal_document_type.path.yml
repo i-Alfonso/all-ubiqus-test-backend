@@ -1,0 +1,22 @@
+uuid: 1f55aca0-9360-4f6a-a427-aaf8449a4f31
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.legal_document_type
+  module:
+    - path
+_core:
+  default_config_hash: jhDjKXW8OI2H6YVjqRpAhlz5DbmXAuToqa8Ee_Leujs
+id: taxonomy_term.legal_document_type.path
+field_name: path
+entity_type: taxonomy_term
+bundle: legal_document_type
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

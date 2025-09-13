@@ -1,0 +1,22 @@
+uuid: c6742efa-e1c8-4136-b914-773a26864c8e
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: BI6ZAOI5TGlt2tdQb-GjVT4QL4K3OX1vfnx9Q8XDaAo
+id: ubiqus_secondary_local_tasks
+theme: ubiqus
+region: pre_content
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Secondary tabs'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }

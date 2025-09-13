@@ -1,0 +1,20 @@
+uuid: 64b8f861-9813-4221-bc55-97a63fdcb6cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.custom_text
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: UE-ftDHuz6Yo77gQbfgqzqoSVWFaEStHL-NKrHwUEJw
+id: paragraph.custom_text
+target_entity_type_id: paragraph
+target_bundle: custom_text
+default_langcode: site_default
+language_alterable: false

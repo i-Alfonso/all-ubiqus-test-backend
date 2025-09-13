@@ -1,0 +1,11 @@
+uuid: 535eca81-aa21-4a1e-84c1-75e540f2d997
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 09_CuENe5mCMacgzvkZyzeOCd5sPVGefVslCFbmj6-Q
+name: 'Links Type'
+vid: links_type
+description: 'Provides a list of Links type to be used on Links or Social Networks Component.'
+weight: 0
+new_revision: false

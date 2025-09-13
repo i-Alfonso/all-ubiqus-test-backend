@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: AOqLFN3DCyezK00ISobbFVf18jER1a7piTXO_W2W9b0
+favicon:
+  mimetype: image/vnd.microsoft.icon
+  path: ''
+  url: ''
+  use_default: true
+features:
+  favicon: true
+  node_user_picture: true
+logo:
+  path: ''
+  url: null
+  use_default: true

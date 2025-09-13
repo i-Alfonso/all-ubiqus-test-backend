@@ -1,0 +1,12 @@
+uuid: 84c04f4b-55d0-4c25-a56d-1e9c8c311948
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: oh4HmWKQ_umdbNB4W7lPDecyfRX1-T37dyevnUB06sc
+id: profession_job_title
+label: 'Profession/job title'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

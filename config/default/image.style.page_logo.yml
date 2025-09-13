@@ -1,0 +1,17 @@
+uuid: d21a1858-4c8e-493e-a9ab-3a9166bc09a8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: drB0tIXO98gxZItJyliHUTdN6WeiYrDj-DVCAdTKtsw
+name: page_logo
+label: 'Page Logo (200x80)'
+effects:
+  c08ccd27-3e8d-4186-8954-116d8fc8150f:
+    uuid: c08ccd27-3e8d-4186-8954-116d8fc8150f
+    id: image_scale_and_crop
+    weight: 2
+    data:
+      width: 200
+      height: 80
+      anchor: center-center

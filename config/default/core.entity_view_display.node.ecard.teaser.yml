@@ -1,0 +1,43 @@
+uuid: 36a459bb-512b-49aa-a81a-22bc5a9cc6e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.ecard.body
+    - field.field.node.ecard.field_components
+    - field.field.node.ecard.field_ecard_alias
+    - field.field.node.ecard.field_ecard_background
+    - field.field.node.ecard.field_ecard_type
+    - field.field.node.ecard.field_tags
+    - node.type.ecard
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: y_0fE51HugdjuEa_RkYR7ODzq0IY6zY17Te8d6Zxq_o
+id: node.ecard.teaser
+targetEntityType: node
+bundle: ecard
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_components: true
+  field_ecard_alias: true
+  field_ecard_background: true
+  field_ecard_type: true
+  field_tags: true
+  langcode: true

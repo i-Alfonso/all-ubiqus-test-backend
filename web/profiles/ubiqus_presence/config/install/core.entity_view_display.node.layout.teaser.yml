@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.layout.field_brand_block
+    - field.field.node.layout.field_language_menu
+    - field.field.node.layout.field_legal_menu
+    - field.field.node.layout.field_legal_notice
+    - field.field.node.layout.field_main_menu
+    - node.type.layout
+  module:
+    - user
+id: node.layout.teaser
+targetEntityType: node
+bundle: layout
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_brand_block: true
+  field_language_menu: true
+  field_legal_menu: true
+  field_legal_notice: true
+  field_main_menu: true
+  langcode: true

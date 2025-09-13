@@ -1,0 +1,24 @@
+uuid: ba2a0e17-c94f-4ebd-8db0-2f79cf1a6782
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.presence_type
+_core:
+  default_config_hash: bJ6E9PueqXArtUwxqAZceJ0dV4E_3_1p__WbfBOr7Zk
+id: taxonomy_term.presence_type.status
+field_name: status
+entity_type: taxonomy_term
+bundle: presence_type
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

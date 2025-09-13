@@ -1,0 +1,24 @@
+uuid: 1e274bc0-1d8a-496a-be39-c90a560405a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.email
+_core:
+  default_config_hash: Je2yLM91exScXpFbrPLhwhf-wfZqoki67K6W_kyie9E
+id: paragraph.email.status
+field_name: status
+entity_type: paragraph
+bundle: email
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,20 @@
+uuid: 4320ad03-c949-4af3-8278-2fa9e4872766
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.phone
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: UBpvS_HjuxL23wWl_2mTuLwR7WlEbBNWGxVr0TDGkxc
+id: paragraph.phone
+target_entity_type_id: paragraph
+target_bundle: phone
+default_langcode: site_default
+language_alterable: false

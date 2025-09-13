@@ -1,0 +1,21 @@
+uuid: 74891cd5-6edd-47fc-a2d1-3f0be9636886
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_surname
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: Tz8iAQiwBMlBFjcWjHMS-UWYKXcrCOIz_6RgyuymJrs
+id: paragraph.identity.field_surname
+field_name: field_surname
+entity_type: paragraph
+bundle: identity
+label: 'Second Surname'
+description: 'Most commonly used for Latin names.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

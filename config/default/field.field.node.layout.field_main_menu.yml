@@ -1,0 +1,66 @@
+uuid: 212874da-21f3-4152-8fc2-7dde4b76f0b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_main_menu
+    - node.type.layout
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 28OR5AhmW39QgFizvcKo1DjCHcYttUr5KzkWFXxasSQ
+id: node.layout.field_main_menu
+field_name: field_main_menu
+entity_type: node
+bundle: layout
+label: 'Main Menu'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      link_default: link_default
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 13
+        enabled: false
+      brand:
+        weight: 14
+        enabled: false
+      custom_text:
+        weight: 15
+        enabled: false
+      email:
+        weight: 16
+        enabled: false
+      identity:
+        weight: 17
+        enabled: false
+      legal_consent:
+        weight: 18
+        enabled: false
+      link_default:
+        weight: 20
+        enabled: true
+      links:
+        weight: 19
+        enabled: false
+      logo_image:
+        weight: 21
+        enabled: false
+      organization:
+        weight: 22
+        enabled: false
+      phone:
+        weight: 23
+        enabled: false
+      profession_job_title:
+        weight: 24
+        enabled: false
+field_type: entity_reference_revisions

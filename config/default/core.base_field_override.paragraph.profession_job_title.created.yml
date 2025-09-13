@@ -1,0 +1,20 @@
+uuid: 9b7a65c2-33ee-4aad-9950-ea20cb8e5c1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.profession_job_title
+_core:
+  default_config_hash: wGL5TYlyIW3aaHWQNyM1GQip62PQ_GFVb-XAkoUF6ns
+id: paragraph.profession_job_title.created
+field_name: created
+entity_type: paragraph
+bundle: profession_job_title
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

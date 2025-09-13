@@ -1,0 +1,12 @@
+uuid: ce27b01b-4b56-4032-9854-7978846a6a4f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: VBKpEKz-qw16qNiXLI5DEHf2KXNMQ7MkNVsT3YOVjbM
+id: identity
+label: Identity
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

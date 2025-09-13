@@ -1,0 +1,32 @@
+uuid: c4cad1df-5317-4ddd-95b7-af1734ae31d7
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - image
+    - media
+_core:
+  default_config_hash: GwQcIhKh8mMJGRGEn6jN3vF5nZ9rZoGZswa2OPSI9gQ
+id: media.field_logo
+field_name: field_logo
+entity_type: media
+type: image
+settings:
+  target_type: file
+  display_field: false
+  display_default: false
+  uri_scheme: public
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+module: image
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

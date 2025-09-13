@@ -1,0 +1,16 @@
+uuid: 1acd50a9-d53d-4629-aeb9-3ea68884bf50
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ubiqusme_user_free
+  module:
+    - user
+_core:
+  default_config_hash: fxglssutRgxlwjpqoM_WmqFoaw9Iz7v3gJwAriZUHNc
+id: user_add_role_action.ubiqusme_user_free
+label: 'Add the UbiqusMe User Free role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ubiqusme_user_free

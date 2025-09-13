@@ -1,0 +1,12 @@
+uuid: cf1c7ada-c2b6-404f-9578-62cc6cb76272
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: ErKBphnnq-RYJsJjqijyhzYOJjoxdSP_1ItEPA-ovCA
+id: bg_papercraft
+label: 'Background Papercraft'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

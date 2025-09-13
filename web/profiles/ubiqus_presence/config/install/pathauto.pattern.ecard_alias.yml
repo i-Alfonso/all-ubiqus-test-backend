@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: ecard_alias
+label: 'eCard Alias'
+type: 'canonical_entities:node'
+pattern: '[node:field_presence:entity:field_presence_alias]/[node:field_ecard_alias:value]'
+selection_criteria:
+  f14f930c-50d9-428f-90a8-dad3cf0041a4:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: f14f930c-50d9-428f-90a8-dad3cf0041a4
+    context_mapping:
+      node: node
+    bundles:
+      ecard_advertaicing: ecard_advertaicing
+      ecard_enterprise: ecard_enterprise
+      ecard_personal: ecard_personal
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -1,0 +1,20 @@
+uuid: d533c1d7-6c48-4846-9d62-3f8bdd5d830b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: g4BYECjvFaMOy83QUjlaXKw_nvPXaY0wNnIOS7u_N_Y
+id: ubiqus_local_actions
+theme: ubiqus
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

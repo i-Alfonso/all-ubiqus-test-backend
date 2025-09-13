@@ -1,0 +1,24 @@
+uuid: a34658de-645c-4202-9054-4952c8c41217
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.phone
+_core:
+  default_config_hash: hzc1up-5YEm8V1ke0n8o58Jlepslrr3G__ox5kTf5YA
+id: paragraph.phone.status
+field_name: status
+entity_type: paragraph
+bundle: phone
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

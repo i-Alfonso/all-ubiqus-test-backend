@@ -1,0 +1,12 @@
+uuid: 584a420c-a8e6-4257-abf3-81be3a4bb0da
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q5n7RQSI1rBrSkcXEvLfJnaeBynAvEixyrxpQ3nKZ_Y
+id: bg_gradient
+label: 'Background Gradient'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

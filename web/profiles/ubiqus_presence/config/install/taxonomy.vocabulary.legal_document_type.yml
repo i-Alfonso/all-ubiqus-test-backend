@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Legal Document Type'
+vid: legal_document_type
+description: 'Types of legal documents'
+weight: 0

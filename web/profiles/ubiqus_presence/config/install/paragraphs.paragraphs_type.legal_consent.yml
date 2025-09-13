@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: legal_consent
+label: 'Legal Consent'
+icon_uuid: null
+icon_default: null
+description: "Legal Consent \r\nLegal documents\r\nConsent"
+behavior_plugins: {  }

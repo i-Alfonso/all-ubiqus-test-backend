@@ -1,0 +1,29 @@
+uuid: 8f0b9b33-d3d9-45a7-a4b6-fcd3af51833d
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.presence_text
+    - node.type.presence
+  module:
+    - contact
+    - filter
+    - media
+    - node
+    - search
+    - shortcut
+    - system
+_core:
+  default_config_hash: rna2NBn6_Jk8OlOR1ZvCY83dCiFZto18bEmnOTWthiw
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access shortcuts'
+  - 'access site-wide contact form'
+  - 'create presence content'
+  - 'search content'
+  - 'use text format presence_text'
+  - 'view media'

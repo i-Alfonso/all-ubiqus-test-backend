@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_characteristics
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_characteristics
+field_name: field_characteristics
+entity_type: paragraph
+bundle: organization
+label: Characteristics
+description: 'E.g. High digitalization'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,12 @@
+uuid: 30c0ca65-2393-4c35-acbd-714ef164a14c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: SYtyS8pIXaKVnUxU1MEm26ynCq_XcNAQwm8yXXr_q0k
+id: organization
+label: Organization
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

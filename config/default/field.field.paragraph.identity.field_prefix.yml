@@ -1,0 +1,21 @@
+uuid: 09df8de1-f623-4608-a48a-0aa92b00daef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_prefix
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: FbZZqjbv8wRTA352HWR4sPIP3kKfkIeRKmxn6IcX_yQ
+id: paragraph.identity.field_prefix
+field_name: field_prefix
+entity_type: paragraph
+bundle: identity
+label: Prefix
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

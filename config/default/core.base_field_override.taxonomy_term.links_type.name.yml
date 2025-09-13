@@ -1,0 +1,20 @@
+uuid: 35cbb7e4-c05f-4f72-b63a-fde38f121a0c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.links_type
+_core:
+  default_config_hash: fw9isT0F50vsq96x2pM47rdU669lM4MWkzUG6AWbWDE
+id: taxonomy_term.links_type.name
+field_name: name
+entity_type: taxonomy_term
+bundle: links_type
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.bg_papercraft.field_numbershapes
+    - field.field.paragraph.bg_papercraft.field_orientation
+    - field.field.paragraph.bg_papercraft.field_theme
+    - paragraphs.paragraphs_type.bg_papercraft
+  module:
+    - options
+id: paragraph.bg_papercraft.default
+targetEntityType: paragraph
+bundle: bg_papercraft
+mode: default
+content:
+  field_orientation:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_theme:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_numbershapes: true

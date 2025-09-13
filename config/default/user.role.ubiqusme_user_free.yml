@@ -1,0 +1,28 @@
+uuid: 29e8e738-dd52-4570-9ca1-2ae2aed685e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.presence_text
+    - media.type.image
+    - node.type.presence
+  module:
+    - filter
+    - media
+    - node
+_core:
+  default_config_hash: 11GuusnTqMpLovscSvPmP66r_T9fk3Hbm6OwQgy7N_Y
+id: ubiqusme_user_free
+label: 'UbiqusMe User Free'
+weight: 4
+is_admin: null
+permissions:
+  - 'create image media'
+  - 'delete own image media'
+  - 'delete own presence content'
+  - 'delete presence revisions'
+  - 'edit own image media'
+  - 'edit own presence content'
+  - 'revert presence revisions'
+  - 'use text format presence_text'
+  - 'view presence revisions'

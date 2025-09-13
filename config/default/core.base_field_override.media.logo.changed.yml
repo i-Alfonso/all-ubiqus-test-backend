@@ -1,0 +1,20 @@
+uuid: d5748183-2ada-4760-8a74-4814394dc56c
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+_core:
+  default_config_hash: tEInsbV5DR-knyoIvAlZdP8LCvlyTmjMJOV1L6ao58M
+id: media.logo.changed
+field_name: changed
+entity_type: media
+bundle: logo
+label: Changed
+description: 'The time the media item was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,15 @@
+uuid: 6c5887aa-de60-424e-9d67-2732f508707a
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 9jaJDUXOpXWRWhC82VAl3wNVTIV5fIwT3pm-_smO87o
+id: logo
+label: Logo
+description: 'An specific image to be managed as logo.'
+source: image
+queue_thumbnail_downloads: false
+new_revision: false
+source_configuration:
+  source_field: field_logo
+field_map: {  }

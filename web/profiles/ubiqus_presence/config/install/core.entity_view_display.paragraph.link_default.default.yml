@@ -1,0 +1,37 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.link_default.field_open_blank
+    - field.field.paragraph.link_default.field_url
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - link
+id: paragraph.link_default.default
+targetEntityType: paragraph
+bundle: link_default
+mode: default
+content:
+  field_open_blank:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_url:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

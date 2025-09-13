@@ -1,0 +1,21 @@
+uuid: e84a2df6-b7f9-44af-9ff5-10f24bd09c71
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_first_name
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: 8soDBcXM3ny66zNtPv-wE-7x6aCHElVedLXtNGJwBCI
+id: paragraph.identity.field_first_name
+field_name: field_first_name
+entity_type: paragraph
+bundle: identity
+label: 'First name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

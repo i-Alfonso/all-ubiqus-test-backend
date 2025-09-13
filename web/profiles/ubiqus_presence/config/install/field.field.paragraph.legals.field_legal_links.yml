@@ -1,0 +1,66 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_legal_links
+    - paragraphs.paragraphs_type.legals
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - entity_reference_revisions
+id: paragraph.legals.field_legal_links
+field_name: field_legal_links
+entity_type: paragraph
+bundle: legals
+label: 'Legal Links'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      link_default: link_default
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 14
+        enabled: false
+      brand:
+        weight: 15
+        enabled: false
+      custom_text:
+        weight: 16
+        enabled: false
+      email:
+        weight: 17
+        enabled: false
+      identity:
+        weight: 18
+        enabled: false
+      legal_consent:
+        weight: 20
+        enabled: false
+      legals:
+        weight: 19
+        enabled: false
+      link_default:
+        weight: 22
+        enabled: true
+      links:
+        weight: 21
+        enabled: false
+      logo_image:
+        weight: 23
+        enabled: false
+      organization:
+        weight: 24
+        enabled: false
+      phone:
+        weight: 25
+        enabled: false
+      profession_job_title:
+        weight: 26
+        enabled: false
+field_type: entity_reference_revisions

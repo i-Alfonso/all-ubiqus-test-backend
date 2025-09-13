@@ -1,0 +1,12 @@
+uuid: bfb386c7-b6e1-42d5-ab60-aff974caf456
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: NoFHmf4MtD5gri8AGpEDL7IErXg2yvASbFbYYLu0cKI
+id: links
+label: Links
+icon_uuid: null
+icon_default: null
+description: 'A group of fields to set a General Link or Social Network'
+behavior_plugins: {  }

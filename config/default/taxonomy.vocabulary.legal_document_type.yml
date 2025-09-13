@@ -1,0 +1,11 @@
+uuid: c447cd44-2cc1-4419-b0d5-2a9360bd5c79
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1zxq3zaX67WfvrB5P7t7Cl_m85sT82DxOp06SuMD0Nc
+name: 'Legal Document Type'
+vid: legal_document_type
+description: 'Types of legal documents'
+weight: 0
+new_revision: false

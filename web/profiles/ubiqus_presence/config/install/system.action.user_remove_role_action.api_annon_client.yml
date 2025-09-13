@@ -1,0 +1,13 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.api_annon_client
+  module:
+    - user
+id: user_remove_role_action.api_annon_client
+label: 'Remove the API Annon Client role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: api_annon_client

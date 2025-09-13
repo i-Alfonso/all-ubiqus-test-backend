@@ -1,0 +1,20 @@
+uuid: 695f737e-f859-474c-9d71-eebd5ebd9620
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.profession_job_title
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: UPkex7yv7l9i6vmrbLsxtG4JRyvD3YqsW9jwQziDUMM
+id: paragraph.profession_job_title
+target_entity_type_id: paragraph
+target_bundle: profession_job_title
+default_langcode: site_default
+language_alterable: false

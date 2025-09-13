@@ -1,0 +1,13 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ubiqusme_user_free
+  module:
+    - user
+id: user_remove_role_action.ubiqusme_user_free
+label: 'Remove the UbiqusMe User Free role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ubiqusme_user_free

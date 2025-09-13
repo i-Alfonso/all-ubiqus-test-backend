@@ -1,0 +1,26 @@
+uuid: c831a768-efa9-434f-afed-1553f8b0eed3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.ecard
+  module:
+    - text
+_core:
+  default_config_hash: NGVlAPLjWEhN3FlaJZExMsmH19V_BLh2WaOxbeyig9M
+id: node.ecard.body
+field_name: body
+entity_type: node
+bundle: ecard
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

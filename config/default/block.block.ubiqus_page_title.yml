@@ -1,0 +1,20 @@
+uuid: d51a09a6-460c-4f07-86bf-98aadd37aa38
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: VYU3sIaeeFzE6GtNj13091vjSP7fQlgzRfVvj3MK-lQ
+id: ubiqus_page_title
+theme: ubiqus
+region: header
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

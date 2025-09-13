@@ -1,0 +1,24 @@
+uuid: 277d46dd-90d1-48b1-9ad0-b390a7b5cdff
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.custom_text
+_core:
+  default_config_hash: 3k6DUBgkSggKYda3Xu82SZMjlHvLb0HrYs4kGZr0MDA
+id: paragraph.custom_text.status
+field_name: status
+entity_type: paragraph
+bundle: custom_text
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

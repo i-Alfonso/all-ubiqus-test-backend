@@ -1,0 +1,11 @@
+uuid: d37b84ca-ebf1-4e11-a954-e1ff3552e589
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: L3KPxSvS_kovzc-c9ZLz383t4e_nilFDRtmsrHZ2Thc
+name: 'Presence Type'
+vid: presence_type
+description: 'Types of presence'
+weight: 0
+new_revision: false

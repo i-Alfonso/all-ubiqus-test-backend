@@ -1,0 +1,20 @@
+uuid: 12896bbc-c906-4576-b0f6-629daf466399
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.brand
+_core:
+  default_config_hash: K58gG78f-1euj3uKnHCRZBEX2ZiaB3rM0Dmfd2HXbW4
+id: paragraph.brand.created
+field_name: created
+entity_type: paragraph
+bundle: brand
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

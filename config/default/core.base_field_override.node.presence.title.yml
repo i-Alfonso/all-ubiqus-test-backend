@@ -1,0 +1,20 @@
+uuid: eaecc7b5-ab9b-4f22-af44-32e41efe1370
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+_core:
+  default_config_hash: xNfi60Qj1jZL9slmG0IMUs1M04I6jBZqb4LOuUTtZRw
+id: node.presence.title
+field_name: title
+entity_type: node
+bundle: presence
+label: 'Presence Title (Internal)'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

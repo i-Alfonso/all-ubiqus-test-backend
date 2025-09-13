@@ -1,0 +1,20 @@
+uuid: ad093abd-840d-4b33-9bef-11ef6868a646
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+_core:
+  default_config_hash: dx2YNLxXkvb9A6vpt0s-0VHiYBpP8LqQ9yxhSwjXGIQ
+id: node.presence.created
+field_name: created
+entity_type: node
+bundle: presence
+label: 'Authored on'
+description: 'The time that the node was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

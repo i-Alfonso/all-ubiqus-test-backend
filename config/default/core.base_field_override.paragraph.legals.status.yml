@@ -1,0 +1,24 @@
+uuid: 4cd2450a-1dea-4c69-8171-581fbfd634f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.legals
+_core:
+  default_config_hash: ltv496_nG6F7PHPP7rdPczqZu8Jg41KpUhmAuiJvAb4
+id: paragraph.legals.status
+field_name: status
+entity_type: paragraph
+bundle: legals
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,16 @@
+uuid: 49d130c6-9ed4-491b-9392-78ae0d0198c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.api_annon_client
+  module:
+    - user
+_core:
+  default_config_hash: PL1lEEenCpAHYlW_EYkZdjIl-5cvSs3ttkAfV38_btc
+id: user_add_role_action.api_annon_client
+label: 'Add the API Annon Client role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: api_annon_client

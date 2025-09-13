@@ -1,0 +1,21 @@
+uuid: 2bd709bb-f313-4a6f-9e87-5751a338d92d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_middle_name
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: lJKMIeo0598UZJpMBbvjRH6pwmgEhCRMzwS3WfQb1kk
+id: paragraph.identity.field_middle_name
+field_name: field_middle_name
+entity_type: paragraph
+bundle: identity
+label: 'Middle name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

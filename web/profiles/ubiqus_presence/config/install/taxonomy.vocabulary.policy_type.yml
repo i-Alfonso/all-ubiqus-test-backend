@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Policy Type'
+vid: policy_type
+description: 'This will handle the policy types.'
+weight: 0

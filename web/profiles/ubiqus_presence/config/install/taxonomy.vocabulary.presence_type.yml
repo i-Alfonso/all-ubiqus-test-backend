@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Presence Type'
+vid: presence_type
+description: 'Types of presence'
+weight: 0

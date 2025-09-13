@@ -1,0 +1,12 @@
+uuid: 48010d48-b21b-4693-b186-aea4bb54a008
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: aWW4w9v0u5JfyP1pM3ngi8-lCiCLyt1MgcPpEOK3K4o
+id: email
+label: Email
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

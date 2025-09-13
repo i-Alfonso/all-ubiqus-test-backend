@@ -1,0 +1,9 @@
+ubiqus_secured_request.settings_form:
+  path: '/admin/config/ubiqus/secured-requests'
+  defaults:
+    _form: '\Drupal\ubiqus_secured_request\Form\SettingsForm'
+    _title: 'Ubiqus Secured Request Settings Form'
+  requirements:
+    _permission: 'administer site configuration'
+  options:
+    _admin_route: TRUE

@@ -1,0 +1,22 @@
+uuid: 977f47d8-42ac-4ffe-a650-043ecf747e03
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: iH4crQpfaEmqnN4bD9FZys6No0ktIPmQ-EJS9pRDZVM
+id: ubiqus_content
+theme: ubiqus
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

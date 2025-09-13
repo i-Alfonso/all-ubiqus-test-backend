@@ -1,0 +1,45 @@
+uuid: 885f707b-65e9-4ab3-a148-53ca21456d56
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.phone.field_custom_label
+    - field.field.paragraph.phone.field_telephone
+    - field.field.paragraph.phone.field_telephone_label
+    - paragraphs.paragraphs_type.phone
+  module:
+    - options
+    - telephone_formatter
+_core:
+  default_config_hash: _jV3hiwd5cBDJ14eFLKRvIuQ3KSnf9ZZrFT6tAz1Y58
+id: paragraph.phone.default
+targetEntityType: paragraph
+bundle: phone
+mode: default
+content:
+  field_custom_label:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_telephone:
+    type: telephone_formatter
+    label: above
+    settings:
+      format: 1
+      link: true
+      default_country: US
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_telephone_label:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

@@ -1,0 +1,22 @@
+uuid: dd9d48d2-c6c1-475e-b44b-86c5e44e3baf
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tags
+  module:
+    - path
+_core:
+  default_config_hash: 3DYj0ftqJ_Ewtmkl1EDcRprQujSD_g2v7xLAVGiIiwI
+id: taxonomy_term.tags.path
+field_name: path
+entity_type: taxonomy_term
+bundle: tags
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

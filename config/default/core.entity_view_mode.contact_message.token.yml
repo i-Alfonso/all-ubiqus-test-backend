@@ -1,0 +1,13 @@
+uuid: 3f974033-ab7a-4041-8d60-4b0f823c1f9a
+langcode: en
+status: true
+dependencies:
+  module:
+    - contact
+_core:
+  default_config_hash: X-u-oHfskJg3f8koTCKJndfJyBWavJ5aWeHGYn2arnE
+id: contact_message.token
+label: Token
+description: ''
+targetEntityType: contact_message
+cache: true

@@ -1,0 +1,18 @@
+uuid: 2e220184-3159-4643-b761-4d2e537a39cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.bg_papercraft
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: paragraph.bg_papercraft
+target_entity_type_id: paragraph
+target_bundle: bg_papercraft
+default_langcode: site_default
+language_alterable: false

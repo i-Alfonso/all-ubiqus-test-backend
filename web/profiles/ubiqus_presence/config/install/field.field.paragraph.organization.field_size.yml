@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_size
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_size
+field_name: field_size
+entity_type: paragraph
+bundle: organization
+label: Size
+description: 'E.g. 70-150 employees'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

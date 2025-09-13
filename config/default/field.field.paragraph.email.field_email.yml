@@ -1,0 +1,21 @@
+uuid: 9c6e44ea-3d6f-40db-a81b-d7ade21eceb6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_email
+    - paragraphs.paragraphs_type.email
+_core:
+  default_config_hash: KIBQgpm-VZiJIcla0z5W37LRBqsPbFoGVd-U3fwMnAQ
+id: paragraph.email.field_email
+field_name: field_email
+entity_type: paragraph
+bundle: email
+label: Email
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

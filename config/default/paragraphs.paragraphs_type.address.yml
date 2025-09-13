@@ -1,0 +1,12 @@
+uuid: 6c2b0f21-91d3-45ea-94f2-08d4901b34cb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: _Z84gxol-6FWDSJhmoB2ycGC6gc1m8KAuXGNfFMqRTw
+id: address
+label: Address
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

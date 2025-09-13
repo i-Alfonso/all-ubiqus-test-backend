@@ -1,0 +1,25 @@
+uuid: 1bc66e10-3efa-4f4d-b8f6-c7b17aaba586
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_consent
+    - paragraphs.paragraphs_type.legal_consent
+_core:
+  default_config_hash: k2GbNyVdkKXRsq_2vb7RAf9Aem2GrOS7XnOLEI_fvsY
+id: paragraph.legal_consent.field_consent
+field_name: field_consent
+entity_type: paragraph
+bundle: legal_consent
+label: Consent
+description: "I've read all the policies and documents related and accept them. "
+required: true
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

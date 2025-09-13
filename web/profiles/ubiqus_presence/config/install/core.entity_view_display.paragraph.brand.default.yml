@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.brand.field_brand_logo
+    - field.field.paragraph.brand.field_slogan
+    - paragraphs.paragraphs_type.brand
+id: paragraph.brand.default
+targetEntityType: paragraph
+bundle: brand
+mode: default
+content:
+  field_brand_logo:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: brand_log_image_style
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_slogan:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

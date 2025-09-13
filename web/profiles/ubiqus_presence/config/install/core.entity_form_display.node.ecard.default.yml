@@ -1,0 +1,182 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.ecard.body
+    - field.field.node.ecard.field_components
+    - field.field.node.ecard.field_ecard_alias
+    - field.field.node.ecard.field_ecard_background
+    - field.field.node.ecard.field_ecard_type
+    - field.field.node.ecard.field_tags
+    - node.type.ecard
+  module:
+    - field_group
+    - paragraphs
+third_party_settings:
+  field_group:
+    group_ecard_settings:
+      children:
+        - group_basic_settings
+        - group_data_components
+        - group_background
+      label: 'ecard settings'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: vertical
+        width_breakpoint: 640
+    group_basic_settings:
+      children:
+        - status
+        - langcode
+        - field_ecard_type
+        - field_ecard_alias
+        - field_tags
+      label: 'Basic Settings'
+      region: content
+      parent_name: group_ecard_settings
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_data_components:
+      children:
+        - field_components
+      label: 'Data Components'
+      region: content
+      parent_name: group_ecard_settings
+      weight: 21
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_background:
+      children:
+        - field_ecard_background
+      label: Background
+      region: content
+      parent_name: group_ecard_settings
+      weight: 22
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+id: node.ecard.default
+targetEntityType: node
+bundle: ecard
+mode: default
+content:
+  field_components:
+    type: paragraphs
+    weight: 5
+    region: content
+    settings:
+      title: 'eCard Data Field'
+      title_plural: 'eCard Data Fields'
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: modal
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_ecard_alias:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ecard_background:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Background
+      title_plural: Backgrounds
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        duplicate: '0'
+    third_party_settings: {  }
+  field_ecard_type:
+    type: options_buttons
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_tags:
+    type: entity_reference_autocomplete_tags
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  body: true
+  created: true
+  path: true
+  promote: true
+  sticky: true
+  uid: true

@@ -1,0 +1,16 @@
+uuid: 26fe1117-0a03-4272-beea-31d6caa16fe4
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ubiqusme_user_free
+  module:
+    - user
+_core:
+  default_config_hash: mafgf_bijMPlJlJSmNHF1yuMNxN1KH6-ukILQ6AUwsQ
+id: user_remove_role_action.ubiqusme_user_free
+label: 'Remove the UbiqusMe User Free role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ubiqusme_user_free

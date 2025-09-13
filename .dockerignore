@@ -1,0 +1,14 @@
+#Ignoring git and cache folders
+.git
+.cache
+
+database
+db-backups
+web/core
+web/modules/contrib
+web/theme/contrib
+web/profiles/contrib
+web/libraries
+vendor
+
+web/sites/*/files

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_custom_label
+    - paragraphs.paragraphs_type.phone
+id: paragraph.phone.field_custom_label
+field_name: field_custom_label
+entity_type: paragraph
+bundle: phone
+label: 'Custom Label'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

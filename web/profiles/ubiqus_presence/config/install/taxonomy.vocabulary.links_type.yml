@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Links Type'
+vid: links_type
+description: 'Provides a list of Links type to be used on Links or Social Networks Component.'
+weight: 0

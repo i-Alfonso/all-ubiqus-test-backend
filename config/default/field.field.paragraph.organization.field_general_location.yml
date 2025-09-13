@@ -1,0 +1,21 @@
+uuid: 6804fbf5-fe77-4468-a3a0-baa232da7a96
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_general_location
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: 0TfWLVNfzZm92E7gO92kMgD69bHhLa5jyUnrJbuwN6U
+id: paragraph.organization.field_general_location
+field_name: field_general_location
+entity_type: paragraph
+bundle: organization
+label: 'General Location'
+description: 'E.g. New York'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

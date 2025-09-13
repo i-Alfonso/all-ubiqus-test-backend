@@ -1,0 +1,22 @@
+uuid: 7f573e49-991a-4b5a-8c11-3abe73815b97
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: 73OpS29jKjDChnL2r9SQZp0KdYcwPxJQqsQhAZ3F00U
+id: ubiqus_primary_local_tasks
+theme: ubiqus
+region: header
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

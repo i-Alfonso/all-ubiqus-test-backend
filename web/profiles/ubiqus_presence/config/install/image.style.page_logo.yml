@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+name: page_logo
+label: 'Page Logo (200x80)'
+effects:
+  c08ccd27-3e8d-4186-8954-116d8fc8150f:
+    uuid: c08ccd27-3e8d-4186-8954-116d8fc8150f
+    id: image_scale_and_crop
+    weight: 2
+    data:
+      width: 200
+      height: 80
+      anchor: center-center

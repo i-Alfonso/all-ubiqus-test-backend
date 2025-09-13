@@ -1,0 +1,33 @@
+uuid: 3b8aadc6-b60d-4e9d-8f76-1fee50c5eeab
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.my_presences
+  module:
+    - views
+_core:
+  default_config_hash: oe0bsxBOk9yoB7uir8-Vd4SlTA3m0LXTjjjEy3haGoo
+name: presences
+label: Presences
+display: modal
+display_configuration:
+  width: '800'
+  height: '650'
+  link_text: 'Select Presence'
+  auto_open: true
+selection_display: no_display
+selection_display_configuration: {  }
+widget_selector: single
+widget_selector_configuration: {  }
+widgets:
+  555e4702-4cf5-4f3e-83e5-f6b6650caf53:
+    settings:
+      submit_text: 'Select Precenes'
+      auto_select: false
+      view: my_presences
+      view_display: my_presences_browser
+    uuid: 555e4702-4cf5-4f3e-83e5-f6b6650caf53
+    weight: 1
+    label: 'My Presences'
+    id: view

@@ -1,0 +1,22 @@
+uuid: 2e760135-fd6b-434d-9f74-4bbf1b62d795
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.layout
+  module:
+    - path
+_core:
+  default_config_hash: FbjX-QFtROi2iHk1McfQAu-SOvxgPL60ZA1CCPeAU4A
+id: node.layout.path
+field_name: path
+entity_type: node
+bundle: layout
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

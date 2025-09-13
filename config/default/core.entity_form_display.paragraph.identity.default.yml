@@ -1,0 +1,70 @@
+uuid: dad2cda6-9f0f-45e4-84b9-dbaa997f4974
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.identity.field_first_name
+    - field.field.paragraph.identity.field_last_name
+    - field.field.paragraph.identity.field_middle_name
+    - field.field.paragraph.identity.field_prefix
+    - field.field.paragraph.identity.field_suffix
+    - field.field.paragraph.identity.field_surname
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: Uj9Z-6FvRVa-MtrCaHZfp-AOQRAPJ4NRouExA7xXrss
+id: paragraph.identity.default
+targetEntityType: paragraph
+bundle: identity
+mode: default
+content:
+  field_first_name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_last_name:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_middle_name:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_prefix:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_suffix:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_surname:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

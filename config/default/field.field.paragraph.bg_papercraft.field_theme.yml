@@ -1,0 +1,25 @@
+uuid: 9f7b077b-37f4-44e2-bde5-b37ccf36c175
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_theme
+    - paragraphs.paragraphs_type.bg_papercraft
+  module:
+    - options
+_core:
+  default_config_hash: GzRI5FwnWDHQP7gHs4mn4kCsAQ2xjaS2_69cUOdTkTY
+id: paragraph.bg_papercraft.field_theme
+field_name: field_theme
+entity_type: paragraph
+bundle: bg_papercraft
+label: Theme
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: sweet
+default_value_callback: ''
+settings: {  }
+field_type: list_string

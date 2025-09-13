@@ -1,0 +1,24 @@
+uuid: 403c1ae5-6cf5-4092-bb04-c068126d9c80
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.address
+_core:
+  default_config_hash: a0P3w1gTkPjCPyt6C-1H0hvRxGvCKAwwVFz8Vt0j4PQ
+id: paragraph.address.status
+field_name: status
+entity_type: paragraph
+bundle: address
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

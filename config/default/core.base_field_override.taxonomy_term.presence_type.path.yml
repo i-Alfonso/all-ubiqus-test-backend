@@ -1,0 +1,22 @@
+uuid: 17181909-6352-493c-b5db-66b03a31ee80
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.presence_type
+  module:
+    - path
+_core:
+  default_config_hash: aHPYd9F8-2v5iLFPILcKVzbr6BAWrdZWGD6wYTvA9NY
+id: taxonomy_term.presence_type.path
+field_name: path
+entity_type: taxonomy_term
+bundle: presence_type
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

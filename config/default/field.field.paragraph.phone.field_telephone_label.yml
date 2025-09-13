@@ -1,0 +1,23 @@
+uuid: 14a0e4ff-f93b-45db-b27c-b7fcf5830a6d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_telephone_label
+    - paragraphs.paragraphs_type.phone
+  module:
+    - options
+_core:
+  default_config_hash: Hys3axhlIpvfwPTWBjmYECguYwWuuhpXpPEwA7w2Wes
+id: paragraph.phone.field_telephone_label
+field_name: field_telephone_label
+entity_type: paragraph
+bundle: phone
+label: 'Telephone Label'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

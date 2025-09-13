@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_consent
+    - paragraphs.paragraphs_type.legal_consent
+id: paragraph.legal_consent.field_consent
+field_name: field_consent
+entity_type: paragraph
+bundle: legal_consent
+label: Consent
+description: 'I''ve read all the policies and documents related and accept them. '
+required: true
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

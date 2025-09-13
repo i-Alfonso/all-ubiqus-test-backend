@@ -1,0 +1,31 @@
+uuid: 279e2245-725b-42a0-9adb-9b5dac13d49d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tags
+    - node.type.ecard
+    - taxonomy.vocabulary.tags
+_core:
+  default_config_hash: 4LyDBnJGZYTdrhu5skN2r1LTqS7JBfg_ky84qCSP6EM
+id: node.ecard.field_tags
+field_name: field_tags
+entity_type: node
+bundle: ecard
+label: Tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

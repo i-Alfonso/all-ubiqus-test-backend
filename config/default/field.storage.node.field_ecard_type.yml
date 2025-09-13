@@ -1,0 +1,26 @@
+uuid: 37a3c95f-e2e0-41fb-bdd6-26c7cc26a9b0
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: LNXYZyHC6Z1x73gkRcai-9j7wrNZwCUzO9J-M9gLG7o
+id: node.field_ecard_type
+field_name: field_ecard_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: personal
+      label: Personal
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,23 @@
+uuid: dd569814-4967-438b-ad01-c43173bbae41
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ecard_type
+    - node.type.ecard
+  module:
+    - options
+_core:
+  default_config_hash: lzfBQ3w5z4HWC3U58mfI5LYTIAulQpssVGniglYr_rE
+id: node.ecard.field_ecard_type
+field_name: field_ecard_type
+entity_type: node
+bundle: ecard
+label: 'eCard Type'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

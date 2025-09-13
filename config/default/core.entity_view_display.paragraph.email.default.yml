@@ -1,0 +1,22 @@
+uuid: a49bc9a3-3e38-4be8-81f5-6d5a2ad1cc86
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.email.field_email
+    - paragraphs.paragraphs_type.email
+_core:
+  default_config_hash: Kcp2CKQR9LFbe7uW0q39ZPaKZ9pe_sRz09c6JqYbHns
+id: paragraph.email.default
+targetEntityType: paragraph
+bundle: email
+mode: default
+content:
+  field_email:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

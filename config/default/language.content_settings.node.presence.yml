@@ -1,0 +1,20 @@
+uuid: 74393272-ac14-4bc0-8354-4e32f3d87a25
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: O4oCDqj5M3tiNJ8Rsj4gi2ZIDywFhXJeuPBgGZ7JNko
+id: node.presence
+target_entity_type_id: node
+target_bundle: presence
+default_langcode: site_default
+language_alterable: true

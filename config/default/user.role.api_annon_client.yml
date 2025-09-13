@@ -1,0 +1,22 @@
+uuid: db17d3e2-47da-41f5-9178-e362f6223448
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs_type_permissions
+_core:
+  default_config_hash: 46Cyn-0hLPqeqiN1wLYL1clOMF7jJc-YXXzvZvRnVZA
+id: api_annon_client
+label: 'API Annon Client'
+weight: 5
+is_admin: null
+permissions:
+  - 'view paragraph content address'
+  - 'view paragraph content custom_text'
+  - 'view paragraph content email'
+  - 'view paragraph content identity'
+  - 'view paragraph content links'
+  - 'view paragraph content logo_image'
+  - 'view paragraph content organization'
+  - 'view paragraph content phone'
+  - 'view paragraph content profession_job_title'

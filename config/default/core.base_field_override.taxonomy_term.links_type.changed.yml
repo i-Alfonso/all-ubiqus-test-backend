@@ -1,0 +1,20 @@
+uuid: 2c5e90a5-76ec-40bd-8bc5-22472050bd0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.links_type
+_core:
+  default_config_hash: Mtxxxnxlz7U_Sz3cZxyRoClUrQgvf1sjWfOW_1d_z2g
+id: taxonomy_term.links_type.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: links_type
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

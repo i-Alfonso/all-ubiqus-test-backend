@@ -1,0 +1,21 @@
+uuid: ea5e35c3-5f8b-4780-a062-edc9ce272a1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ecard_alias
+    - node.type.ecard
+_core:
+  default_config_hash: VN0-Mxh-IqwvTsKWoxCWdz9o9bA740Yq9MFrdQxYGRw
+id: node.ecard.field_ecard_alias
+field_name: field_ecard_alias
+entity_type: node
+bundle: ecard
+label: 'eCard Alias'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

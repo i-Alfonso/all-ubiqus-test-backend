@@ -1,0 +1,22 @@
+uuid: d942d126-b445-44c6-8c43-c46f30b89101
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+_core:
+  default_config_hash: Xjp_ChdkRTdihOTAF3exelSo5tFAUIx6ZJ3G582EKkg
+id: media.logo.name
+field_name: name
+entity_type: media
+bundle: logo
+label: Name
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: string

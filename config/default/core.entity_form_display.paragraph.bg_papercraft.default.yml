@@ -1,0 +1,32 @@
+uuid: 97c92d80-30f4-4131-963f-dbd94763d644
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.bg_papercraft.field_numbershapes
+    - field.field.paragraph.bg_papercraft.field_orientation
+    - field.field.paragraph.bg_papercraft.field_theme
+    - paragraphs.paragraphs_type.bg_papercraft
+_core:
+  default_config_hash: 2f3jv0uzIQhlAw06WlADPxvTxf7uhxrS9JNnzpNfwyI
+id: paragraph.bg_papercraft.default
+targetEntityType: paragraph
+bundle: bg_papercraft
+mode: default
+content:
+  field_orientation:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_theme:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_numbershapes: true
+  status: true

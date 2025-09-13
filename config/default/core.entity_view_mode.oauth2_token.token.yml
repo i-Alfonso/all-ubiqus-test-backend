@@ -1,0 +1,13 @@
+uuid: d2e169cd-16f4-4131-97a3-773b39ef9613
+langcode: en
+status: true
+dependencies:
+  module:
+    - simple_oauth
+_core:
+  default_config_hash: 0ByVxn-gbFqIyELSCciPK4AQq9F_6MB1YTiChBYvr4s
+id: oauth2_token.token
+label: Token
+description: ''
+targetEntityType: oauth2_token
+cache: true

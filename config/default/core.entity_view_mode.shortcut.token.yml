@@ -1,0 +1,13 @@
+uuid: f9fcbdfb-e431-48c0-9461-b6c8e651c2c8
+langcode: en
+status: true
+dependencies:
+  module:
+    - shortcut
+_core:
+  default_config_hash: 2dB1cOiWxN4z6SgPspoodgxr3oK0Rd6BuEZSh1X941Q
+id: shortcut.token
+label: Token
+description: ''
+targetEntityType: shortcut
+cache: true

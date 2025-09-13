@@ -1,0 +1,21 @@
+uuid: c21c7019-fb26-4192-b9d5-3909565978b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_profession_job_title
+    - paragraphs.paragraphs_type.profession_job_title
+_core:
+  default_config_hash: '-SRE6-I5EmWHSPpNgu9c4bj7dmaE8SfFjIY9g14gtFY'
+id: paragraph.profession_job_title.field_profession_job_title
+field_name: field_profession_job_title
+entity_type: paragraph
+bundle: profession_job_title
+label: 'Profession/job title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

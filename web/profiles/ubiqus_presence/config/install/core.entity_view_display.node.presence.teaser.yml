@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.presence.body
+    - field.field.node.presence.field_ecards
+    - field.field.node.presence.field_presence_alias
+    - field.field.node.presence.field_tags
+    - node.type.presence
+  module:
+    - user
+id: node.presence.teaser
+targetEntityType: node
+bundle: presence
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_ecards: true
+  field_presence_alias: true
+  field_tags: true
+  langcode: true

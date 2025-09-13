@@ -1,0 +1,168 @@
+uuid: 5efd803d-4752-4a6b-aa60-3f53b970a008
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.organization
+  module:
+    - jsonapi_defaults
+third_party_settings:
+  jsonapi_defaults:
+    page_limit: 50
+_core:
+  default_config_hash: 5xKPyzbi-WM-0975ka097rkYa_XM8Nrvf68X1dfQ6N0
+id: paragraph--organization
+disabled: false
+path: component/organization
+resourceType: paragraph--organization
+resourceFields:
+  id:
+    disabled: true
+    fieldName: id
+    publicName: id
+    enhancer:
+      id: ''
+  uuid:
+    disabled: false
+    fieldName: uuid
+    publicName: uuid
+    enhancer:
+      id: ''
+  revision_id:
+    disabled: true
+    fieldName: revision_id
+    publicName: revision_id
+    enhancer:
+      id: ''
+  langcode:
+    disabled: false
+    fieldName: langcode
+    publicName: langcode
+    enhancer:
+      id: ''
+  type:
+    disabled: false
+    fieldName: type
+    publicName: type
+    enhancer:
+      id: ''
+  status:
+    disabled: true
+    fieldName: status
+    publicName: status
+    enhancer:
+      id: ''
+  created:
+    disabled: true
+    fieldName: created
+    publicName: created
+    enhancer:
+      id: ''
+  parent_id:
+    disabled: false
+    fieldName: parent_id
+    publicName: parent_id
+    enhancer:
+      id: ''
+  parent_type:
+    disabled: false
+    fieldName: parent_type
+    publicName: parent_type
+    enhancer:
+      id: ''
+  parent_field_name:
+    disabled: false
+    fieldName: parent_field_name
+    publicName: parent_field_name
+    enhancer:
+      id: ''
+  behavior_settings:
+    disabled: true
+    fieldName: behavior_settings
+    publicName: behavior_settings
+    enhancer:
+      id: ''
+  default_langcode:
+    disabled: true
+    fieldName: default_langcode
+    publicName: default_langcode
+    enhancer:
+      id: ''
+  revision_default:
+    disabled: true
+    fieldName: revision_default
+    publicName: revision_default
+    enhancer:
+      id: ''
+  revision_translation_affected:
+    disabled: true
+    fieldName: revision_translation_affected
+    publicName: revision_translation_affected
+    enhancer:
+      id: ''
+  content_translation_source:
+    disabled: true
+    fieldName: content_translation_source
+    publicName: content_translation_source
+    enhancer:
+      id: ''
+  content_translation_outdated:
+    disabled: true
+    fieldName: content_translation_outdated
+    publicName: content_translation_outdated
+    enhancer:
+      id: ''
+  content_translation_changed:
+    disabled: true
+    fieldName: content_translation_changed
+    publicName: content_translation_changed
+    enhancer:
+      id: ''
+  field_buying_signal:
+    disabled: false
+    fieldName: field_buying_signal
+    publicName: field_buying_signal
+    enhancer:
+      id: ''
+  field_characteristics:
+    disabled: false
+    fieldName: field_characteristics
+    publicName: field_characteristics
+    enhancer:
+      id: ''
+  field_company_name:
+    disabled: false
+    fieldName: field_company_name
+    publicName: field_company_name
+    enhancer:
+      id: ''
+  field_general_location:
+    disabled: false
+    fieldName: field_general_location
+    publicName: field_general_location
+    enhancer:
+      id: ''
+  field_industry:
+    disabled: false
+    fieldName: field_industry
+    publicName: field_industry
+    enhancer:
+      id: ''
+  field_revenue:
+    disabled: false
+    fieldName: field_revenue
+    publicName: field_revenue
+    enhancer:
+      id: ''
+  field_size:
+    disabled: false
+    fieldName: field_size
+    publicName: field_size
+    enhancer:
+      id: ''
+  field_slogan:
+    disabled: false
+    fieldName: field_slogan
+    publicName: field_slogan
+    enhancer:
+      id: ''

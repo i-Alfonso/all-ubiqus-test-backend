@@ -1,0 +1,22 @@
+uuid: f43ef2c5-5c0d-4d34-8707-8b19ad205180
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+_core:
+  default_config_hash: UpACQBnEsRf-LQce9p2lW7Lfl2mAaKePRxRHENtF138
+id: node.presence.menu_link
+field_name: menu_link
+entity_type: node
+bundle: presence
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

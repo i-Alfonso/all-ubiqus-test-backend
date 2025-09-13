@@ -1,0 +1,20 @@
+uuid: 7dc48795-fd35-4c57-b906-0ac79aaa445d
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: bGy5ZJez0A9G0Mr8qwAg_GtXJGWhnMjhCgwct_C24kY
+id: paragraph.link_default
+target_entity_type_id: paragraph
+target_bundle: link_default
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,13 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ubiqusme_user_free
+  module:
+    - user
+id: user_add_role_action.ubiqusme_user_free
+label: 'Add the UbiqusMe User Free role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ubiqusme_user_free

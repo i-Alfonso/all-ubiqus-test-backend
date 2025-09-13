@@ -1,0 +1,72 @@
+uuid: cfb06a37-f5d8-420b-b69a-1a0ad0f1a646
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.layout.field_brand_block
+    - field.field.node.layout.field_language_menu
+    - field.field.node.layout.field_legal_menu
+    - field.field.node.layout.field_legal_notice
+    - field.field.node.layout.field_main_menu
+    - node.type.layout
+  module:
+    - entity_reference_revisions
+    - user
+_core:
+  default_config_hash: eikcWzyeYZj_8n-OE6nntvfSWgPKLt7cltAg8HLvaFY
+id: node.layout.default
+targetEntityType: node
+bundle: layout
+mode: default
+content:
+  field_brand_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_language_menu:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_legal_menu:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_legal_notice:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_main_menu:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

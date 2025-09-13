@@ -1,0 +1,35 @@
+uuid: 936a73e3-35a7-45a1-b2fb-af0aa3cdbb67
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.logo.field_logo
+    - image.style.medium
+    - media.type.logo
+  module:
+    - image
+_core:
+  default_config_hash: ZJswBv3OA1-qjwKUfjJLeTJkTPtQ8hK3E8EjeOGudnc
+id: media.logo.media_library
+targetEntityType: media
+bundle: logo
+mode: media_library
+content:
+  thumbnail:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_logo: true
+  langcode: true
+  name: true
+  uid: true

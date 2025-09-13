@@ -1,0 +1,12 @@
+uuid: 1d3ea7b1-9926-44e1-828e-49d236def156
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: IOnfNffeVlqIJqBJ2-65o7IgnRmXxDNc9qDihsTawZU
+id: legal_consent
+label: 'Legal Consent'
+icon_uuid: null
+icon_default: null
+description: "Legal Consent \r\nLegal documents\r\nConsent"
+behavior_plugins: {  }

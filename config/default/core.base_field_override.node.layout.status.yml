@@ -1,0 +1,24 @@
+uuid: c6565654-14d1-40dc-9285-589c17dbb412
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.layout
+_core:
+  default_config_hash: 8-j5W0grNfyPiNXj0jWkDIi9KdmsMdSZMuci1yjJO8Q
+id: node.layout.status
+field_name: status
+entity_type: node
+bundle: layout
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

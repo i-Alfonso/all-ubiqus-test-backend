@@ -1,0 +1,11 @@
+uuid: 1714027a-e808-4b11-a649-1e5fc11be5bf
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: BlJr3-spzAOcs5AgTtYuXRzo2OQS6q_CYXMg9Z45pmo
+name: 'Policy Type'
+vid: policy_type
+description: 'This will handle the policy types.'
+weight: 0
+new_revision: false

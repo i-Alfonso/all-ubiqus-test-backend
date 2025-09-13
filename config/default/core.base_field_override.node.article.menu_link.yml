@@ -1,0 +1,22 @@
+uuid: 5fb44eb0-6c4b-402f-834f-0fefff23e877
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+_core:
+  default_config_hash: dkgcgem9y_njCho7IfhDCQkVZrm-U5toBb6zBBr4QXg
+id: node.article.menu_link
+field_name: menu_link
+entity_type: node
+bundle: article
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

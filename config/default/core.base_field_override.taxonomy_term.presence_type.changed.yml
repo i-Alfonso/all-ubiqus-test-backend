@@ -1,0 +1,20 @@
+uuid: a4aea7c8-a887-4dc7-9b12-7e72ace63089
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.presence_type
+_core:
+  default_config_hash: BnKYXWsbDdwrsNhKaRQ-x8eN0u0aRmZ-XYiHDwGHR4o
+id: taxonomy_term.presence_type.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: presence_type
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

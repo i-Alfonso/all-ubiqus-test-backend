@@ -1,0 +1,53 @@
+##
+# Operational services to run the application in your local environment.
+##
+version: '3.9'
+
+services:
+  # Container to run Apache/PHP
+  dashboard-issue-mr-www:
+    env_file:
+      - .env
+    build:
+      context: .
+      target: build-prod
+      args:
+        - APP_FOLDER=.
+        - CONTAINER_APACHE_HTML=$BASE_PATH
+        - DRUPAL_SETTINGS_PHP=$DRUPAL_SETTINGS_PHP
+    hostname: "${PROJECT_NAME}"
+    networks:
+      - service-tier
+    domainname: "${DOMAINS_ALLOWED}"
+    container_name: "${HASH_ENV}_${PROJECT_NAME}_${HASH_VERSION}_www"
+    user: root
+    environment:
+      VIRTUAL_HOST: "${DOMAINS_ALLOWED}"
+      LETSENCRYPT_HOST: "${DOMAINS_ALLOWED}"
+    links:
+      - ${DOCKER_COMPOSE_SERVICE_ISSUE_MR}-db
+    volumes:
+      - ${DRUPAL_FILES_VOLUME_PATH}:${BASE_PATH}/web/sites/default/files
+      - ${DRUPAL_SETTINGS_PHP}:${BASE_PATH}/web/sites/default/settings.php
+      - ${DRUPAL_OAUTH_KEYS_FOLDER}:${BASE_PATH}/keys
+
+  # Container to run our database
+  dashboard-issue-mr-db:
+    env_file:
+      - .env
+    image: mariadb:$MARIADB_TAG
+    networks:
+      - service-tier
+    container_name: "${HASH_ENV}_${PROJECT_NAME}_${HASH_VERSION}_db"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASS_ROOT}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASS}
+    volumes:
+      - ${DRUPAL_DATABASE_VOLUME_PATH}:/var/lib/mysql
+
+networks:
+  service-tier:
+    name: service-tier
+    external: true

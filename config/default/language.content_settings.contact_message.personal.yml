@@ -1,0 +1,13 @@
+uuid: fe0cce6a-ef44-4a15-877e-010393fb97de
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.personal
+_core:
+  default_config_hash: PEEDLLufEXpt5cvwnV4huMl_ZSJM170mffIC5ItwAIU
+id: contact_message.personal
+target_entity_type_id: contact_message
+target_bundle: personal
+default_langcode: site_default
+language_alterable: false

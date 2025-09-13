@@ -1,0 +1,14 @@
+uuid: 04a4d41c-be5d-44d5-b49d-c2422d0a3110
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: bbgn47cuZA-kKXZO-LvyFPzP2Rht9hmrQCW3o-guccU
+id: feedback
+label: 'Website feedback'
+recipients:
+  - isaac.gasi@gmail.com
+reply: ''
+weight: 0
+message: 'Your message has been sent.'
+redirect: ''

@@ -1,0 +1,87 @@
+uuid: ce97ffed-25eb-48f3-be7c-830083f61026
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_components
+    - node.type.ecard
+    - paragraphs.paragraphs_type.address
+    - paragraphs.paragraphs_type.email
+    - paragraphs.paragraphs_type.identity
+    - paragraphs.paragraphs_type.logo_image
+    - paragraphs.paragraphs_type.phone
+    - paragraphs.paragraphs_type.profession_job_title
+    - paragraphs.paragraphs_type.social_links
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: s7zSGXSOjPIJuxGiYtdeUO_GwPI0em_Wt2D2iuScxI4
+id: node.ecard.field_components
+field_name: field_components
+entity_type: node
+bundle: ecard
+label: 'Data Components'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      address: address
+      social_links: social_links
+      email: email
+      identity: identity
+      logo_image: logo_image
+      phone: phone
+      profession_job_title: profession_job_title
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 14
+        enabled: true
+      bg_papercraft:
+        weight: 18
+        enabled: false
+      brand:
+        weight: 15
+        enabled: false
+      custom_text:
+        weight: 16
+        enabled: false
+      email:
+        weight: 17
+        enabled: true
+      identity:
+        weight: 18
+        enabled: true
+      legal_consent:
+        weight: 19
+        enabled: false
+      legals:
+        weight: 20
+        enabled: false
+      link_default:
+        weight: 21
+        enabled: false
+      links:
+        weight: 22
+        enabled: false
+      logo_image:
+        weight: 23
+        enabled: true
+      organization:
+        weight: 24
+        enabled: false
+      phone:
+        weight: 25
+        enabled: true
+      profession_job_title:
+        weight: 26
+        enabled: true
+      social_links:
+        weight: 16
+        enabled: true
+field_type: entity_reference_revisions

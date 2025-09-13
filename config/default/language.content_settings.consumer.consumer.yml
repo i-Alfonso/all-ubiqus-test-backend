@@ -1,0 +1,19 @@
+uuid: 388617a8-86b2-4c61-af49-291a3982278f
+langcode: en
+status: true
+dependencies:
+  module:
+    - consumers
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: QeEUm_rsFjq_zWVAezlovA6BBZzOJriWPdR5ooRgmIo
+id: consumer.consumer
+target_entity_type_id: consumer
+target_bundle: consumer
+default_langcode: site_default
+language_alterable: false

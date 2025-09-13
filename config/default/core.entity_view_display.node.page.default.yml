@@ -1,0 +1,29 @@
+uuid: de53c47d-cd1b-4c6d-9ce8-a61f2c032519
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.page.body
+    - node.type.page
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: sHfaeCe1amhJPQLgdyJeegUcAu8gyKZ-JxZu1FAiS64
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  links:
+    weight: 101
+    region: content
+hidden:
+  langcode: true

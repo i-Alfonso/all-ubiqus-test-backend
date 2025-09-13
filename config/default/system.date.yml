@@ -1,0 +1,11 @@
+_core:
+  default_config_hash: x7tr7G3k6FvO8zNscaQe0XNHiYWEbvdGkr9ygvXEZ3Q
+first_day: 0
+country:
+  default: MX
+timezone:
+  default: America/Los_Angeles
+  user:
+    configurable: true
+    default: 0
+    warn: false

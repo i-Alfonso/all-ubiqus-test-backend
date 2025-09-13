@@ -1,0 +1,22 @@
+uuid: 2c35f7be-93ae-4982-8433-128e8901d19b
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: yNJnyiunLYvGW3nn7frYUHOEk5L7NtSHfb6E72F0wFM
+id: ubiqus_help
+theme: ubiqus
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

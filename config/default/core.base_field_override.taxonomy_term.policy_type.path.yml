@@ -1,0 +1,22 @@
+uuid: 320b22ce-2aa9-4168-a706-5cb8c14e1c2f
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.policy_type
+  module:
+    - path
+_core:
+  default_config_hash: UbWJdIadI7yQBKlV_XgIluiHAl4C6tpKc9xUXclRFhY
+id: taxonomy_term.policy_type.path
+field_name: path
+entity_type: taxonomy_term
+bundle: policy_type
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

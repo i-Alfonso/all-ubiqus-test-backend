@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_telephone
+    - paragraphs.paragraphs_type.phone
+  module:
+    - telephone
+id: paragraph.phone.field_telephone
+field_name: field_telephone
+entity_type: paragraph
+bundle: phone
+label: Telephone
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone

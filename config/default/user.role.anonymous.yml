@@ -1,0 +1,35 @@
+uuid: b5f89b2a-f2ed-4352-9ee3-55c681bd03a7
+langcode: en
+status: true
+dependencies:
+  module:
+    - contact
+    - media
+    - paragraphs_type_permissions
+    - search
+    - system
+_core:
+  default_config_hash: YlDa1BKdL6GUCnXEBhKgDcwXxoz9FjcajZRF3_DemCw
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access site-wide contact form'
+  - 'search content'
+  - 'view media'
+  - 'view paragraph content address'
+  - 'view paragraph content bg_gradient'
+  - 'view paragraph content bg_papercraft'
+  - 'view paragraph content brand'
+  - 'view paragraph content custom_text'
+  - 'view paragraph content email'
+  - 'view paragraph content identity'
+  - 'view paragraph content link_default'
+  - 'view paragraph content links'
+  - 'view paragraph content logo_image'
+  - 'view paragraph content organization'
+  - 'view paragraph content phone'
+  - 'view paragraph content profession_job_title'
+  - 'view paragraph content social_links'

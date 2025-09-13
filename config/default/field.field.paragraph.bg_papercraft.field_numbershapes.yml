@@ -1,0 +1,27 @@
+uuid: 4f172ec1-b0ec-4145-9821-e573e08bfec1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_numbershapes
+    - paragraphs.paragraphs_type.bg_papercraft
+_core:
+  default_config_hash: vACDdKZNEiJ4dOTdN6ChlBgZ_MP2D_OhmDXvwvEEmEU
+id: paragraph.bg_papercraft.field_numbershapes
+field_name: field_numbershapes
+entity_type: paragraph
+bundle: bg_papercraft
+label: 'Number of Shapes'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: 5
+default_value_callback: ''
+settings:
+  min: 2
+  max: 10
+  prefix: ''
+  suffix: ''
+field_type: integer

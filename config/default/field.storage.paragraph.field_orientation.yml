@@ -1,0 +1,29 @@
+uuid: b0453468-e9ac-4543-bc42-04f4923c9f5c
+langcode: es
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: 91HoiVPvcxFEBrNvupDS9kI_Sb1fDbykmQhJiB02JMU
+id: paragraph.field_orientation
+field_name: field_orientation
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: left
+      label: Left
+    -
+      value: right
+      label: Right
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

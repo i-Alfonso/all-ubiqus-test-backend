@@ -1,0 +1,24 @@
+uuid: 83e91c5a-b047-4bdc-9864-9a79a34581a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presence
+_core:
+  default_config_hash: LxXLXgkgBsLkE8DaBgncW8uU6GHtR7JLhGACI1I9hsA
+id: node.presence.status
+field_name: status
+entity_type: node
+bundle: presence
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

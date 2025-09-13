@@ -1,0 +1,20 @@
+uuid: 57f37b24-04a0-4411-a422-e267ccc4bb67
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.document
+_core:
+  default_config_hash: Z3R0GhElC2UazhKtjqA8ROLY8vUCnQiynfLLPum3wkU
+id: media.document.changed
+field_name: changed
+entity_type: media
+bundle: document
+label: Changed
+description: 'The time the media item was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,21 @@
+uuid: 710832b5-5231-4f5d-aa59-936c0b56b628
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.custom_text
+_core:
+  default_config_hash: _sZRTHdlDUm_fFLO8T1NiSJo4RNcqihX9rjP4CbfeoQ
+id: paragraph.custom_text.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: custom_text
+label: Label
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

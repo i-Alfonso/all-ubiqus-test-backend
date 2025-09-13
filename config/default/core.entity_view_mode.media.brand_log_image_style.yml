@@ -1,0 +1,13 @@
+uuid: 6f19e703-289a-4b07-80b9-47c14bacc2cb
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: xgIYuZcZk688RP_rP2CWZer8FHzNjsmtRYE9JlJnjo8
+id: media.brand_log_image_style
+label: 'Brand Log Image Style'
+description: ''
+targetEntityType: media
+cache: true

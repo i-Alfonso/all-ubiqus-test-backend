@@ -1,0 +1,22 @@
+uuid: f4c88cfb-26f1-4cc9-8105-b9595a62923a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+_core:
+  default_config_hash: ZDv2bqHXm0MOTlSpzISQJ5q2DieVS2mtO6uKTSkbHPw
+id: node.article.uid
+field_name: uid
+entity_type: node
+bundle: article
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

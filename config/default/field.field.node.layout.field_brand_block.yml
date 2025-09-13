@@ -1,0 +1,63 @@
+uuid: 247f2b7c-1fbb-466e-b4f3-caed68aec2a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_brand_block
+    - node.type.layout
+    - paragraphs.paragraphs_type.brand
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: P8HHt3OKQbrRA9BR5PtuSgPPLY_--n-QBZPZdQov8Qg
+id: node.layout.field_brand_block
+field_name: field_brand_block
+entity_type: node
+bundle: layout
+label: 'Brand Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      brand: brand
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 12
+        enabled: false
+      brand:
+        weight: 13
+        enabled: true
+      custom_text:
+        weight: 14
+        enabled: false
+      email:
+        weight: 15
+        enabled: false
+      identity:
+        weight: 16
+        enabled: false
+      legal_consent:
+        weight: 17
+        enabled: false
+      links:
+        weight: 18
+        enabled: false
+      logo_image:
+        weight: 19
+        enabled: false
+      organization:
+        weight: 20
+        enabled: false
+      phone:
+        weight: 21
+        enabled: false
+      profession_job_title:
+        weight: 22
+        enabled: false
+field_type: entity_reference_revisions

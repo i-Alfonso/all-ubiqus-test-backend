@@ -1,0 +1,31 @@
+uuid: 7c4c9f6b-ed6f-4a29-bee3-b9ff164fcd6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tags
+    - node.type.presence
+    - taxonomy.vocabulary.tags
+_core:
+  default_config_hash: C02mCzq0xMzNPWZMpyW1DZGGVKLopeMqmNnaVigaqDE
+id: node.presence.field_tags
+field_name: field_tags
+entity_type: node
+bundle: presence
+label: Tags
+description: "Tag your presence, this is going to help to be searchable and appear in top results, if you tag wisely. \r\n<br> Separate your tags with commas e.g. guitar player, musician, artist"
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

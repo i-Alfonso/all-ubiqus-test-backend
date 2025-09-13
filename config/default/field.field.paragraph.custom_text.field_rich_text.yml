@@ -1,0 +1,24 @@
+uuid: b93af99b-3ad3-4826-880a-c4db87d4ead7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rich_text
+    - paragraphs.paragraphs_type.custom_text
+  module:
+    - text
+_core:
+  default_config_hash: dMpTau-2RN-CiepSao0pcGHTvYf0bsGSnw_02IsCqpA
+id: paragraph.custom_text.field_rich_text
+field_name: field_rich_text
+entity_type: paragraph
+bundle: custom_text
+label: 'Rich Text'
+description: 'This is a custom rich text allowing to basic HTML tags. '
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

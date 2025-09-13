@@ -1,0 +1,7 @@
+name: Address test
+type: module
+description: 'Provides functionality for testing the address module.'
+package: Testing
+dependencies:
+  - address:address
+  - drupal:views

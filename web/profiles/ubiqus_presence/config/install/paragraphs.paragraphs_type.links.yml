@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: links
+label: Links
+icon_uuid: null
+icon_default: null
+description: 'A group of fields to set a General Link or Social Network'
+behavior_plugins: {  }

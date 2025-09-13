@@ -1,0 +1,21 @@
+uuid: 84e12ecc-0235-47b8-a5d1-ba35a99ccf28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_characteristics
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: R83tMTnJtH9EAem43de5T6ppKFOC2qfENYoUjujvvsk
+id: paragraph.organization.field_characteristics
+field_name: field_characteristics
+entity_type: paragraph
+bundle: organization
+label: Characteristics
+description: 'E.g. High digitalization'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

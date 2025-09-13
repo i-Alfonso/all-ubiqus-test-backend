@@ -1,0 +1,24 @@
+uuid: dcae3b3a-7a9b-4a57-995d-2dd81a23adef
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: qkpTWP_u4DvI4ZMn3ZfBGaLs8KC94zVil0zFjdNQqVc
+id: presence_alias
+label: 'Presence Alias'
+type: 'canonical_entities:node'
+pattern: '[node:field_presence_alias:value]'
+selection_criteria:
+  f5766359-e7ba-4b6b-b4c0-c6a1583d8bb5:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: f5766359-e7ba-4b6b-b4c0-c6a1583d8bb5
+    context_mapping:
+      node: node
+    bundles:
+      presence: presence
+selection_logic: and
+weight: -5
+relationships: {  }

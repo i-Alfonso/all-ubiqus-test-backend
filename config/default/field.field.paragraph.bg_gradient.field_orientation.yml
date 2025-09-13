@@ -1,0 +1,25 @@
+uuid: 0b163939-2838-454e-90bd-390cbf5a45f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_orientation
+    - paragraphs.paragraphs_type.bg_gradient
+  module:
+    - options
+_core:
+  default_config_hash: 5dAMRg62P6IKBS-IobyjZELptgOwaWYXI-YCcpwlXWQ
+id: paragraph.bg_gradient.field_orientation
+field_name: field_orientation
+entity_type: paragraph
+bundle: bg_gradient
+label: Orientation
+description: "left|Left\r\nright|Right"
+required: true
+translatable: false
+default_value:
+  -
+    value: left
+default_value_callback: ''
+settings: {  }
+field_type: list_string

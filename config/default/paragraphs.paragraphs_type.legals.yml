@@ -1,0 +1,12 @@
+uuid: a03b1466-6cd2-417c-aff7-b864330f5351
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: f0lDrJZ6ZBsOIfj9CrQPOkhKpCW9zUnTrflz3n4I4iY
+id: legals
+label: Legals
+icon_uuid: null
+icon_default: null
+description: 'A legal text field and link to legal pages'
+behavior_plugins: {  }

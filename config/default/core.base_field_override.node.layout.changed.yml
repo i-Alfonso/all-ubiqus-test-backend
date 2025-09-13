@@ -1,0 +1,20 @@
+uuid: dedc9a15-66a7-4665-a1af-2cf4f3682f25
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.layout
+_core:
+  default_config_hash: jWER31XmY4ww5sGvMiHc0rIgleZKbF_-nJdx16H4qr0
+id: node.layout.changed
+field_name: changed
+entity_type: node
+bundle: layout
+label: Changed
+description: 'The time that the node was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

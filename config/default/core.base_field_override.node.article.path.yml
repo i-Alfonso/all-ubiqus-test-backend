@@ -1,0 +1,22 @@
+uuid: 79af5d3d-f4fe-4dfe-89d0-7abff6c0d3ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+  module:
+    - path
+_core:
+  default_config_hash: WjXvzeSgrYfDDATtJKl2Xq0PRP6JUJ_DtiUxsXKTjfA
+id: node.article.path
+field_name: path
+entity_type: node
+bundle: article
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

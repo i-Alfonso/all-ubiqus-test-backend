@@ -1,0 +1,22 @@
+uuid: a0ef4422-43ec-4a99-90a7-3efa7df8d4bb
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - taxonomy
+_core:
+  default_config_hash: gt2LHRPmEBjxVDhWtt4PcLUirnfx1oHzKL0yagICEDM
+id: paragraph.field_link_type
+field_name: field_link_type
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

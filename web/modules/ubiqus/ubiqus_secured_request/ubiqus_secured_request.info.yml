@@ -1,0 +1,8 @@
+name: 'UbiquesMe Secured Requests'
+type: module
+description: 'UbiquesMe Secured Requests: provides overrides, fixes and new features.'
+
+core_version_requirement: ^10 || ^11
+package: 'ubiqusme'
+
+configure: ubiqus_secured_request.settings_form

@@ -1,0 +1,21 @@
+uuid: 94410811-ef93-4f7c-ad30-3db2700bfa45
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_custom_label
+    - paragraphs.paragraphs_type.phone
+_core:
+  default_config_hash: hT6jsvvG7Ebb871-7q34nyPdq-pdqXqBUTGEozo0-v4
+id: paragraph.phone.field_custom_label
+field_name: field_custom_label
+entity_type: paragraph
+bundle: phone
+label: 'Custom Label'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

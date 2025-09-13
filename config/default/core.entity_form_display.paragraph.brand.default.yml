@@ -1,0 +1,35 @@
+uuid: ad7602a6-63cc-4a1f-a48a-d702af6f8dbe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.brand.field_brand_logo
+    - field.field.paragraph.brand.field_slogan
+    - paragraphs.paragraphs_type.brand
+  module:
+    - media_library
+_core:
+  default_config_hash: lhXw8Xp1Unpt7tYRugF1_lyxTbLAFIrHfOuf8ODLaTM
+id: paragraph.brand.default
+targetEntityType: paragraph
+bundle: brand
+mode: default
+content:
+  field_brand_logo:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_slogan:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

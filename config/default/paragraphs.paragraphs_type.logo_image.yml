@@ -1,0 +1,12 @@
+uuid: ba66e810-ade0-4e7f-8a9c-acabb77bc04c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: g6NrL1UUf_dwMz5_93w_iWrCkUBAvO7lWVNYMU8N9-w
+id: logo_image
+label: Logo/Image
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

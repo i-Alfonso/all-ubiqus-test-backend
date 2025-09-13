@@ -1,0 +1,21 @@
+uuid: 90b1fc38-2a32-4792-b214-f26b05a9879d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_code_reg_license
+    - paragraphs.paragraphs_type.profession_job_title
+_core:
+  default_config_hash: T9WQwLiglz1Kzc-lMrXpO8f7lBIO8VrBRKsoZp3ivaE
+id: paragraph.profession_job_title.field_code_reg_license
+field_name: field_code_reg_license
+entity_type: paragraph
+bundle: profession_job_title
+label: Code/Reg/License
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

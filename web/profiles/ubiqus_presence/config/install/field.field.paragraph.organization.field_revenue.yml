@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_revenue
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_revenue
+field_name: field_revenue
+entity_type: paragraph
+bundle: organization
+label: Revenue
+description: 'E.g.  $70 - $110 million USD / year'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

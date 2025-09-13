@@ -1,0 +1,24 @@
+uuid: 72e99e4e-0d65-4cbe-9bde-689196ada5d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.brand
+_core:
+  default_config_hash: u691_xMzkO_haW3MDnI0pJ1yOVex4P61-BNOifNmryQ
+id: paragraph.brand.status
+field_name: status
+entity_type: paragraph
+bundle: brand
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

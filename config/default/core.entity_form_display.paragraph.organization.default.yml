@@ -1,0 +1,93 @@
+uuid: dccb09a1-95f1-43ef-a87b-437a3d534830
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.organization.field_buying_signal
+    - field.field.paragraph.organization.field_characteristics
+    - field.field.paragraph.organization.field_company_name
+    - field.field.paragraph.organization.field_general_location
+    - field.field.paragraph.organization.field_industry
+    - field.field.paragraph.organization.field_revenue
+    - field.field.paragraph.organization.field_size
+    - field.field.paragraph.organization.field_slogan
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: Yx07DTixJfu5iDvn18soEczkG2ROgFZABUjEuTIRwCI
+id: paragraph.organization.default
+targetEntityType: paragraph
+bundle: organization
+mode: default
+content:
+  field_buying_signal:
+    type: string_textfield
+    weight: 7
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_characteristics:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_company_name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_general_location:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_industry:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_revenue:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_size:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_slogan:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true

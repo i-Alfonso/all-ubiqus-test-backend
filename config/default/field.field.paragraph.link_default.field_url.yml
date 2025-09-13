@@ -1,0 +1,25 @@
+uuid: 34716f4e-d5ab-4efb-96df-ca70f49bf279
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_url
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - link
+_core:
+  default_config_hash: 67ghbeN7xPgs-kzhUO9BQP_yNqSf-zGHt9Y_FMdIR3o
+id: paragraph.link_default.field_url
+field_name: field_url
+entity_type: paragraph
+bundle: link_default
+label: URL
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

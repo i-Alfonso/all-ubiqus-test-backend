@@ -1,0 +1,22 @@
+uuid: 4838a676-9040-411a-8df9-ef8c9d6fef35
+langcode: en
+status: true
+dependencies:
+  module:
+    - consumers
+_core:
+  default_config_hash: 8kt2ShFAIUBoWPbmpEvYjR8rWByAPmLplcBWpjO0f34
+id: consumer.consumer.owner_id
+field_name: owner_id
+entity_type: consumer
+bundle: consumer
+label: 'User ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\consumers\Entity\Consumer::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

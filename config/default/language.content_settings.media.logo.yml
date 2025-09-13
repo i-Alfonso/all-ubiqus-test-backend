@@ -1,0 +1,20 @@
+uuid: 8463e27b-36f3-47af-a4f1-8dff8a807356
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: ooSRK_zUuHp_R_0ZkaVJtNJGmeSoNNFiw583EfGzvkg
+id: media.logo
+target_entity_type_id: media
+target_bundle: logo
+default_langcode: site_default
+language_alterable: false

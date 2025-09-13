@@ -1,0 +1,24 @@
+uuid: 06815b48-35a1-4461-97a1-72effafffba9
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+_core:
+  default_config_hash: 5OTRHGJQGRrTlGlIXJaglt0DXVrt5nK8vnRY16IfQoE
+id: media.logo.status
+field_name: status
+entity_type: media
+bundle: logo
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

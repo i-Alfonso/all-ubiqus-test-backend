@@ -1,0 +1,6 @@
+ubiqus_secured_request.settings_form:
+  title: 'Ubiqus Secured Request Settings'
+  route_name: ubiqus_secured_request.settings_form
+  description: 'Ubiqus Secured Request Settings Form'
+  parent: user.admin_index
+  weight: 99

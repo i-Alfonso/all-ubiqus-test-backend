@@ -1,0 +1,39 @@
+uuid: 895e04c5-f806-4133-85ca-63ffdbf81c10
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.profession_job_title.field_code_reg_license
+    - field.field.paragraph.profession_job_title.field_profession_job_title
+    - paragraphs.paragraphs_type.profession_job_title
+_core:
+  default_config_hash: L0vxhBJ7C_bz-MDX1I0Jvr3YVFLaYmcNpGL6cWvF48k
+id: paragraph.profession_job_title.default
+targetEntityType: paragraph
+bundle: profession_job_title
+mode: default
+content:
+  field_code_reg_license:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_profession_job_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true

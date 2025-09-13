@@ -1,0 +1,24 @@
+uuid: f199572d-f7e0-462c-a182-a2908bd629e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.legal_consent
+_core:
+  default_config_hash: xOcibS-4iV1Ut_xOx1xsASrNo1d8XIopHZ9mOUXERqU
+id: paragraph.legal_consent.status
+field_name: status
+entity_type: paragraph
+bundle: legal_consent
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

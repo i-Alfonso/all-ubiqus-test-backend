@@ -1,0 +1,16 @@
+uuid: 9e09a97a-7596-4757-b335-2c16ce779c83
+langcode: en
+status: true
+dependencies:
+  module:
+    - pathauto
+  enforced:
+    module:
+      - user
+_core:
+  default_config_hash: mjuYWX1bgeHkr3gs2AWevipHRHptHxcavAnUUnj9GDM
+id: pathauto_update_alias_user
+label: 'Update URL alias'
+type: user
+plugin: pathauto_update_alias
+configuration: {  }

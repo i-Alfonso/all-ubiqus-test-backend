@@ -1,0 +1,69 @@
+uuid: b19e4039-b822-4038-9729-c3d411558461
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legal_menu
+    - node.type.layout
+    - paragraphs.paragraphs_type.link_default
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: CO8wRsUoLAsAxGq0wuNbjjJsnwk6T5inQF2KothIiLU
+id: node.layout.field_legal_menu
+field_name: field_legal_menu
+entity_type: node
+bundle: layout
+label: 'Legal Menu'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      link_default: link_default
+    negate: 0
+    target_bundles_drag_drop:
+      address:
+        weight: 14
+        enabled: false
+      brand:
+        weight: 15
+        enabled: false
+      custom_text:
+        weight: 16
+        enabled: false
+      email:
+        weight: 17
+        enabled: false
+      identity:
+        weight: 18
+        enabled: false
+      legal_consent:
+        weight: 20
+        enabled: false
+      legals:
+        weight: 19
+        enabled: false
+      link_default:
+        weight: 22
+        enabled: true
+      links:
+        weight: 21
+        enabled: false
+      logo_image:
+        weight: 23
+        enabled: false
+      organization:
+        weight: 24
+        enabled: false
+      phone:
+        weight: 25
+        enabled: false
+      profession_job_title:
+        weight: 26
+        enabled: false
+field_type: entity_reference_revisions

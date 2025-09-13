@@ -1,0 +1,22 @@
+uuid: 3cafbd0d-992b-4867-afa5-097a47fc8886
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.logo
+_core:
+  default_config_hash: it1_mIWYWbSsd1h1To2Zr_7PInMregXQeFGvWH3u4_A
+id: media.logo.uid
+field_name: uid
+entity_type: media
+bundle: logo
+label: 'Authored by'
+description: 'The user ID of the author.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

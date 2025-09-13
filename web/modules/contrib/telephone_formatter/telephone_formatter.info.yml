@@ -1,0 +1,6 @@
+name: 'Telephone Formatter'
+description: "Formats telephone fields using google's libphonenumber library"
+core_version_requirement: ^10.1 || ^11
+dependencies:
+  - drupal:telephone
+type: module

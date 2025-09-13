@@ -1,0 +1,21 @@
+uuid: b72079c7-d4e4-442c-95cb-775e5f040582
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_revenue
+    - paragraphs.paragraphs_type.organization
+_core:
+  default_config_hash: IaKf2tEcXH8KYvC-CavbPoWN5XUpxvn327ZglJRT3U0
+id: paragraph.organization.field_revenue
+field_name: field_revenue
+entity_type: paragraph
+bundle: organization
+label: Revenue
+description: 'E.g.  $70 - $110 million USD / year'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

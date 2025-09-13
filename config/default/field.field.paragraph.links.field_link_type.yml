@@ -1,0 +1,31 @@
+uuid: 09a2f765-8449-42b5-b842-42c45c893bf4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_link_type
+    - paragraphs.paragraphs_type.links
+    - taxonomy.vocabulary.links_type
+_core:
+  default_config_hash: R2T-FcVm7jfKta_zwwmQvRiPzMf3z7IJs6smCPgLR1A
+id: paragraph.links.field_link_type
+field_name: field_link_type
+entity_type: paragraph
+bundle: links
+label: 'Link Type'
+description: 'Select the Type of Link to be created.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      links_type: links_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

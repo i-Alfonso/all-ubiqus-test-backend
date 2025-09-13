@@ -1,0 +1,24 @@
+uuid: d856e1d8-0538-4b62-9164-916e12663577
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.links_type
+_core:
+  default_config_hash: FLsWV81xZBVHhEVnw9X3cyzcH02FAw6xUpHNI0NLUZs
+id: taxonomy_term.links_type.status
+field_name: status
+entity_type: taxonomy_term
+bundle: links_type
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

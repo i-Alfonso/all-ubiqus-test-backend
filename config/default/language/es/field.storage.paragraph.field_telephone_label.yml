@@ -1,0 +1,10 @@
+settings:
+  allowed_values:
+    3:
+      label: Inicio
+    7:
+      label: Paginador
+    8:
+      label: Otro(s)
+    9:
+      label: Personalizado

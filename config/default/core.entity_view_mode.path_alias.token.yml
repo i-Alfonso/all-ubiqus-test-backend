@@ -1,0 +1,13 @@
+uuid: 7c34f2b0-c32e-4aff-92b5-cbfd142c569a
+langcode: en
+status: true
+dependencies:
+  module:
+    - path_alias
+_core:
+  default_config_hash: GiQY8TcbkMat1Lpyz5z9WMUYl6KWQ46XSdW-b5GOKrQ
+id: path_alias.token
+label: Token
+description: ''
+targetEntityType: path_alias
+cache: true

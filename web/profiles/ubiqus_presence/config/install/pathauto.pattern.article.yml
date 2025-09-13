@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: article
+label: Article
+type: 'canonical_entities:node'
+pattern: 'blog/[node:title]'
+selection_criteria:
+  0824ffcf-d61f-4ea9-82b3-a69dac473180:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 0824ffcf-d61f-4ea9-82b3-a69dac473180
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+selection_logic: and
+weight: -5
+relationships: {  }

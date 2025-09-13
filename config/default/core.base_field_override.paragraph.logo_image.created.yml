@@ -1,0 +1,20 @@
+uuid: 0da4a9f3-bfd4-4685-842d-415973151d71
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.logo_image
+_core:
+  default_config_hash: f9K3rORmujPI6YMBvGTXCYUCirDxHcWo6dcETiDpwBs
+id: paragraph.logo_image.created
+field_name: created
+entity_type: paragraph
+bundle: logo_image
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

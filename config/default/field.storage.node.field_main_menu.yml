@@ -1,0 +1,23 @@
+uuid: 34a56f64-d9bb-44a6-8b86-8ffe0b1619c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+_core:
+  default_config_hash: I_tNPa5p1h4Ylfk2P9FOomB-y21Y6P0aRXGtzfMR7lo
+id: node.field_main_menu
+field_name: field_main_menu
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

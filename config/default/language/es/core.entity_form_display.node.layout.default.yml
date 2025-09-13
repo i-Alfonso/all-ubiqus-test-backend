@@ -1,0 +1,17 @@
+content:
+  field_brand_block:
+    settings:
+      title: Párrafo
+      title_plural: Paragraphs
+  field_language_menu:
+    settings:
+      title: Párrafo
+      title_plural: Paragraphs
+  field_legal_menu:
+    settings:
+      title: Párrafo
+      title_plural: Paragraphs
+  field_main_menu:
+    settings:
+      title: Párrafo
+      title_plural: Paragraphs

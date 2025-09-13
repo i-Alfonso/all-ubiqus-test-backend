@@ -1,0 +1,22 @@
+uuid: f5aa092c-9407-427c-baf0-0aace0c980b2
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ubiqus
+_core:
+  default_config_hash: i64-ba1vOQ_87ik_rg-ix1WSJxquYlSQn2M9odHpx7Q
+id: ubiqus_messages
+theme: ubiqus
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

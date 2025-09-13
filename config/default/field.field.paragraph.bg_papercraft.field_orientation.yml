@@ -1,0 +1,25 @@
+uuid: fcbf127d-b36c-4224-8dcb-40acd4e50327
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_orientation
+    - paragraphs.paragraphs_type.bg_papercraft
+  module:
+    - options
+_core:
+  default_config_hash: pGs17tUvZgJ7gAG0BJWwDaQh6pVW3Iy6nayqfNmWbXk
+id: paragraph.bg_papercraft.field_orientation
+field_name: field_orientation
+entity_type: paragraph
+bundle: bg_papercraft
+label: Orientation
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: right
+default_value_callback: ''
+settings: {  }
+field_type: list_string

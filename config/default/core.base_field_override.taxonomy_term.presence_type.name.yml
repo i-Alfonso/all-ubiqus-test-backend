@@ -1,0 +1,20 @@
+uuid: ed8ba23f-cec5-429e-bb55-dfbb5ff6d612
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.presence_type
+_core:
+  default_config_hash: 9x4Zb24Fw9RJUsEgub0FreJITwG9x6osAmNLIaQtAI4
+id: taxonomy_term.presence_type.name
+field_name: name
+entity_type: taxonomy_term
+bundle: presence_type
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

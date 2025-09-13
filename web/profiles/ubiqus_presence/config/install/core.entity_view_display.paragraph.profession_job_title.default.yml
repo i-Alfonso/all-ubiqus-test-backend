@@ -1,0 +1,29 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.profession_job_title.field_code_reg_license
+    - field.field.paragraph.profession_job_title.field_profession_job_title
+    - paragraphs.paragraphs_type.profession_job_title
+id: paragraph.profession_job_title.default
+targetEntityType: paragraph
+bundle: profession_job_title
+mode: default
+content:
+  field_code_reg_license:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_profession_job_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

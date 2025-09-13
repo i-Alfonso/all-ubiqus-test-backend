@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies: {  }
+id: brand
+label: Brand
+icon_uuid: null
+icon_default: null
+description: 'An image and description field to define the brand.'
+behavior_plugins: {  }

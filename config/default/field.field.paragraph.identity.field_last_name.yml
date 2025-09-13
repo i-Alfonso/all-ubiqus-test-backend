@@ -1,0 +1,21 @@
+uuid: 6c8ed019-f249-41bb-82de-ae25361356e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_last_name
+    - paragraphs.paragraphs_type.identity
+_core:
+  default_config_hash: KVByS3oWeZIhz0vTPNeUoeu0Vr_38LVu42h_OFbGwmE
+id: paragraph.identity.field_last_name
+field_name: field_last_name
+entity_type: paragraph
+bundle: identity
+label: 'Last name'
+description: 'Last Name or First Surname for Latin convention names.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
